@@ -97,6 +97,11 @@
    "options": [],
    "source_sha256": "4fb6b9e15f226013abf32f3e5444a81fdba808d3e21a8bd468f46fdd16be6a18"
   },
+  "L2-ES02": {
+   "text": "用 UML 工具 (a) 重画下方医院系统的类图，(b) 从类图自动生成 Java 类。",
+   "options": [],
+   "source_sha256": "0fd8033dccce1ce7b2b08bc0638cf59e25c16a692150a3e9aef206bafe82d9d8"
+  },
   "L3-TF01": {
    "text": "泛型框架是一种避免显式类型转换的方式。",
    "options": [
@@ -1125,7 +1130,7 @@
     "∀parent → lChild < Parent ≤ rChild",
     "∀parent → lChild ≥ Parent ≤ rChild"
    ],
-   "source_sha256": "65ae4619a38967d2d8630c9f990128d0cd62febee35b4b30961db8842006a66a"
+   "source_sha256": "9822e006d3791dd2f120b5677d31fc4c5caa3c2cafbf51743dbc525558a8aa20"
   },
   "L13-MC02": {
    "text": "下列哪一个用高度来平衡树？",
@@ -1146,6 +1151,16 @@
     "节点深度"
    ],
    "source_sha256": "290a1362515462e7c1f01a892b4df3c1e7327247f4242d9a239a382d9c7d7fd7"
+  },
+  "L13-MC04": {
+   "text": "下列哪个逻辑式表示 BST 的性质？",
+   "options": [
+    "∀u, x, y → leftChild(u) < parent(x) ≤ rightChild(y)",
+    "∀u, x, y → leftChild(u) ≥ parent(x) ≥ rightChild(y)",
+    "∀u, x, y → leftChild(u) ≥ parent(x) ≤ rightChild(y)",
+    "∀u, x, y → leftChild(u) > rightChild(y) ≤ parent(x)"
+   ],
+   "source_sha256": "9a771ca44cc9faced2c9c99ac1831d2afc24332b6c3641ae3a650b76720420d9"
   },
   "L13-FB01": {
    "text": "二叉搜索树的性质（规则）是 ____[1]。",
@@ -1244,9 +1259,9 @@
     "每个节点不是红色就是黑色。",
     "每个叶子节点都是红色。",
     "若节点是红色，它的两个孩子都是黑色。",
-    "以上都不是（另一版：插入的节点总是红色）"
+    "以上都不是"
    ],
-   "source_sha256": "1dd78337473ab9007004c3cf8f5cc97a92768aba5c6b458daeb175fd84382c2a"
+   "source_sha256": "2cec3f7ced49fec6fc34342fa8b09f7a9c686c9fa860b05c2dd02494080fc3e0"
   },
   "L14-MC02": {
    "text": "下列关于红黑树的说法哪个不正确？",
@@ -1327,6 +1342,16 @@
     "红黑树"
    ],
    "source_sha256": "eee6580b6dcd09d4fbc22cb354d94beca08bf5931e8cfc557c4748e5b89753bd"
+  },
+  "L14-MC10": {
+   "text": "下列关于红黑树的说法哪个不正确？",
+   "options": [
+    "每个节点不是红色就是黑色。",
+    "每个叶子节点都是红色。",
+    "若节点是红色，它的两个孩子都是黑色。",
+    "每个新插入的节点一开始都涂成红色。"
+   ],
+   "source_sha256": "0808cdb2787755e78ddb5dc606793c15eb961c3b23fd35a0cda9acedd64a840e"
   },
   "L14-FB01": {
    "text": "在红黑树中，新插入的节点总是 ____[1] 色。",

@@ -22,7 +22,7 @@ SOURCES = {
     "M24": "2023/24 春季期中真题",
     "F25": "2025 秋季考试真题",
     "K": "课堂/会考提示",
-    "AS1": "作业1 · AS CPS2232 DSA_Unit1-4.pdf",
+    "AS1": "作业1 · AS CPS2232 DSA_Unit1-4",
 }
 EXAMS = {
     "M24": dict(title="2023/24 Spring Mid-Term Exam", short="24春期中",
@@ -34,12 +34,6 @@ EXAMS = {
                 parts=[(1, "Part A: True or False (10 questions: 100 points, 10pt each)"), (11, "Part B: Multiple Choice (10 questions: 100 points, 10pt each)"),
                        (21, "Part C: Short answers/Fill-in the gap (10 questions: 100 points: 10pts each)"), (31, "Part D: Essay (4 questions: 100 points: 25pts each)")]),
 }
-# 期中前 = Lecture 1–7 (both past midterms test lists from Lecture 7), plus the Lecture 9 hashing items both
-# midterms test: bucket-array modulo indexing (already in the Lecture 6 slides) and polynomial string hash codes.
-# Everything else (Lecture 8, the rest of Lecture 9, Lecture 10–14) is 期中后.
-MID_LAST_LECTURE = 7
-MID_EXTRA_KEYS = {"hash-n20", "hash-n21", "hc-hello", "hc-tops", "hc-three"}
-
 Q = []
 TF_ZH =["正确（True）", "错误（False）"]
 
@@ -255,7 +249,7 @@ tf(6, "map-size", "The map.size() insert an object in the map and returns the nu
 tf(6, "keyset-val", "The map.keySet() returns the set of values in a map.", "F", "keySet() 返回所有键组成的 Set；values() 才返回值的集合。", "B", "map.keySet() 返回 map 中值的集合。")
 mc(6, "ordered-ds", "One of the following is used to create an ordered data structure", ["HashMap", "HashSet", "LinkedHashMap", "TreeMap"], "CD",
    "C、D 都对。ordered（有序）指遍历顺序是确定的：LinkedHashMap 按插入（或访问）顺序遍历，Lecture 6 也把 LinkedHashSet 称为 ordered collection；TreeMap 按键排序，sorted 也一定是 ordered。HashMap、HashSet 无序。如果题目问的是“排序（sorted）”，才只有 D。2024 春期中选 D 判对。",
-   ["无序。", "应选。按插入（或访问）顺序遍历，是有序（ordered）结构。", "应选。按键升序排列（sorted），也是有序结构。", "无序。"], "A B M24",
+   ["HashMap 不保证遍历顺序。", "HashSet 不保证遍历顺序。", "应选。按插入（或访问）顺序遍历。", "应选。按键排序遍历。"], "A B M24",
    "下列哪一个用于创建有序的数据结构？", ["HashMap", "HashSet", "LinkedHashMap", "TreeMap"], exam={"M24": "21"})
 mc(6, "lhm-params", "In the following constructor statement LinkedHashMap(16, 0.75f), 16 and 0.75f are known as ____ and ____",
    ["Key and value pair", "InitialCapacity and loadfactor", "Data and operation", "Object and address"], "B",
@@ -422,7 +416,7 @@ fb(9, "fold-164", "Given that the size of an array N = 11. With the use of\na) S
    "A B", "数组大小 N = 11，分别用 a) Shift Folding、b) Boundary Folding 求键 164281509 的下标：a) ____[1]  b) ____[2]")
 fb(9, "dh-89", "Given an array size N = 11 and a PRIME of 7. If the key of an object is 89, and that the primary hash function index is full. Calculate the secondary hash function for the next two indexes in which i = 1, 2.\ni = 1: ____[1]   i = 2: ____[2]",
    ["3", "5"], "h(89) = 89 % 11 = 1；h'(89) = 7 − 89 % 7 = 7 − 5 = 2。i=1：(1 + 1×2) % 11 = 3；i=2：(1 + 2×2) % 11 = 5。",
-   "A B", "N = 11，PRIME = 7，键 89 的主哈希位置已满，求 i = 1、2 时的下一个下标：i=1 ____[1]，i=2 ____[2]")
+   "A", "N = 11，PRIME = 7，键 89 的主哈希位置已满，求 i = 1、2 时的下一个下标：i=1 ____[1]，i=2 ____[2]")
 fb(9, "dh-15", "Given an array size N = 11 and a PRIME of 7. If the key of an object is 15, and that the primary hash function index is full. Calculate the secondary hash function for the next two indexes in which i = 1, 2.\ni = 1: ____[1]   i = 2: ____[2]",
    ["10", "5"], "h(15) = 15 % 11 = 4；h'(15) = 7 − 15 % 7 = 7 − 1 = 6。i=1：(4 + 6) % 11 = 10；i=2：(4 + 12) % 11 = 5。",
    "B", "N = 11，PRIME = 7，键 15 的主哈希位置已满，求 i = 1、2 时的下一个下标：i=1 ____[1]，i=2 ____[2]")
@@ -457,7 +451,7 @@ fb(10, "loglinear", "The O(n log n) time complexity is known as ____[1].", ["log
 fb(10, "exp-hanoi", "The time complexity O(2ⁿ) is applicable to ____[1] problem.", ["Towers of Hanoi / recursive Fibonacci (exponential time)"],
    "O(2ⁿ) 是指数时间，例如汉诺塔（移动 2ⁿ − 1 次，Lecture 1），以及 Lecture 10 举的递归求 Fibonacci。", "B", "时间复杂度 O(2ⁿ) 适用于 ____[1] 问题。")
 fb(10, "exp-sort", "The time complexity O(2ⁿ) is applicable to ____[1] sort.", ["no common sorting algorithm (O(2ⁿ) is exponential, e.g. Towers of Hanoi)"],
-   "题库A 版本问的是 “… sort”，学长批注 “not any common”：常见排序都是 O(n²) 或 O(n log n)。", "A", "时间复杂度 O(2ⁿ) 适用于 ____[1] 排序。")
+   "题库A第 2 页与题库B第 21 页问的是 “… sort”。常见排序的最坏时间通常是 O(n²) 或 O(n log n)，本题的指数式不是这类排序的紧确数量级。", "A B", "时间复杂度 O(2ⁿ) 适用于 ____[1] 排序。")
 fb(10, "hamilton", "A Hamiltonian cycle is a cycle that visits each ____[1] in the graph exactly once and returns to the ____[2].",
    ["vertex", "starting vertex"], "哈密顿回路经过每个顶点恰好一次并回到起点。", "A B", "哈密顿回路是经过图中每个 ____[1] 恰好一次并回到 ____[2] 的回路。")
 fb(10, "log2", "Given that i) n = 16, ii) n = 32, iii) n = 256; the time complexity T(N) = log₂n is ____[1], ____[2], ____[3].",
@@ -484,7 +478,7 @@ for _k, _lst, _src in [("qs-a", "0 3 -1 5 2", "A B"), ("qs-b", "0 -1 3 5 2", "A 
                        ("qs-d", "4 5 2 4 1 3 5 9 3 8 9 7", "A B"), ("qs-e", "5 2 9 3 8 4 0 1 6 7", "B K")]:
     es(11, _k, f"With the partition technique of the quick sort, sort the following list of numbers using every first element as pivot:\n    {_lst}",
        "", _src, f"用快速排序的划分（partition）方法，每次取第一个元素为 pivot，对列表 {_lst} 排序。",
-       note="题库原文写成 “partition technique of the selection sort”，按课上的快速排序理解。" if _k != "qs-e" else "课堂板书例题；会考提示：Lecture 11 的 quick sort 会考。")
+       note="题库原文写成 “partition technique of the selection sort”，按课上的快速排序理解。" if _k != "qs-e" else "题库B，第 22 页，第 31 题的第二组数据；课堂也讨论了此例。")
 es(11, "alg-merge", "State the algorithm for MergeSort.", "", "A B", "写出归并排序算法。")
 es(11, "alg-quick", "State the algorithm for QuickSort.", "", "A B", "写出快速排序算法。")
 es(11, "alg-select", "State the algorithm for SelectionSort.", "", "B", "写出选择排序算法。")
@@ -495,9 +489,9 @@ tf(13, "bst-dup-lt", "The following logical formula\n    ∀ parentNode(n) → l
    "课上定义：左 < 父 ≤ 右，重复元素放到右子树。", "A B", "逻辑式 ∀ parentNode(n) → leftChild(l) < parentNode(n) ≤ rightChild(r) 描述了含重复元素的 BST 中节点的大小关系。")
 tf(13, "bst-dup-le", "The following logical formula\n    ∀ parentNode(n) → leftChild(l) ≤ parentNode(n) ≤ rightChild(r)\nstates the order of relation of nodes in a binary search tree with duplicate elements.", "F",
    "按课上（Lecture 14）的定义：左 < 父 ≤ 右，重复元素一律放右子树，左边写 ≤ 与此不符，所以为 False。注意这是定义约定：CLRS 等教材允许两边都用 ≤。另外严格地说，BST 性质要对整棵左右子树成立，而不只是直接孩子。", "B", "逻辑式 ∀ parentNode(n) → leftChild(l) ≤ parentNode(n) ≤ rightChild(r) 描述了含重复元素的 BST 中节点的大小关系。")
-mc(13, "bst-prop", "Which of the following satisfies the BST property (in logic formula, the property of the BST is ______)",
+mc(13, "bst-prop", "Which of the following satisfies the BST property?",
    ["∀parent → lChild > Parent ≤ rChild", "∀parent → lChild ≥ Parent ≥ rChild", "∀parent → lChild < Parent ≤ rChild", "∀parent → lChild ≥ Parent ≤ rChild"], "C",
-   "BST：左孩子 < 父 ≤ 右孩子。题库B 另一版用 leftChild(u) < parent(x) ≤ rightChild(y) 写法，答案相同。",
+   "按课程约定，左子树的键小于父节点，右子树的键大于或等于父节点。",
    ["左边方向反了。", "左右都反了。", "应选。", "左边方向反了。"], "A B", "下列哪一个满足 BST 性质？",
    ["∀parent → lChild > Parent ≤ rChild", "∀parent → lChild ≥ Parent ≥ rChild", "∀parent → lChild < Parent ≤ rChild", "∀parent → lChild ≥ Parent ≤ rChild"])
 mc(13, "use-height", "One of the following uses height(s) for balancing trees.", ["Red-black trees", "Binary search trees", "AVL trees", "Priority heap"], "C",
@@ -507,6 +501,16 @@ mc(13, "avl-bf", "In AVL trees, ______ is used to balance a tree.", ["node color
    "B、C 都对。AVL 每个节点保存高度，由左右子树高度算出平衡因子，平衡因子超出 {−1, 0, 1} 就旋转。平衡因子是直接判据，高度是它的依据；L13-MC02 也把“用高度平衡”的树答作 AVL。",
    ["红黑树用颜色。", "应选。直接决定是否旋转、做哪种旋转。", "应选。节点保存高度，平衡因子由高度算出。", "深度无关。"], "B",
    "在 AVL 树中，______ 用于平衡树。", ["节点颜色", "节点平衡因子", "节点高度", "节点深度"])
+_bst_formulas = [
+    "∀u, x, y → leftChild(u) < parent(x) ≤ rightChild(y)",
+    "∀u, x, y → leftChild(u) ≥ parent(x) ≥ rightChild(y)",
+    "∀u, x, y → leftChild(u) ≥ parent(x) ≤ rightChild(y)",
+    "∀u, x, y → leftChild(u) > rightChild(y) ≤ parent(x)",
+]
+mc(13, "bst-prop-formal", "In logic formula, the property of the BST is ______", _bst_formulas, "A",
+   "按课上的约定，左子树的所有键都小于父节点，右子树的所有键都大于或等于父节点。",
+   ["应选。左 < 父 ≤ 右。", "两个不等式方向都反了。", "左孩子必须小于父节点。", "父节点应小于或等于右孩子。"],
+   "B", "下列哪个逻辑式表示 BST 的性质？", _bst_formulas, note="题库B，第 3 页，第 8 题。")
 fb(13, "bst-rule", "The property (rule) of a binary search tree is stated as ____[1].", ["for any node: leftChild < parent ≤ rightChild"],
    "左子树所有元素小于它，右子树所有元素大于等于它。", "A B", "二叉搜索树的性质（规则）是 ____[1]。")
 fb(13, "bst-replace", "A node that is deleted from a binary search tree is replaced by ____[1].",
@@ -541,9 +545,9 @@ tf(14, "rb-black", "In a red black tree, every simple path from a node to a desc
 tf(14, "rb-adjred", "In a red black tree, two adjacent nodes can be red.", "F",
    "红节点的孩子必须是黑色，不能有两个相邻（父子）红节点；出现即违规，需要重新着色或旋转。", "A B", "在红黑树中，两个相邻节点可以都是红色。")
 mc(14, "rb-prop", "Which of the following is not correct about the properties of a red black tree.",
-   ["Every node is either red or black.", "Every leaf node is red.", "If a node is red, then both of its children are black.", "None  (another version: Every inserted node is always red.)"], "B",
-   "叶子（NIL）节点是黑色的。", ["正确性质。", "错误说法，应选。", "正确性质。", "B 是错误说法，所以不是 None；另一版的“插入节点总是红色”也是正确说法。"],
-   "A B", "下列关于红黑树性质的说法哪个不正确？", ["每个节点不是红色就是黑色。", "每个叶子节点都是红色。", "若节点是红色，它的两个孩子都是黑色。", "以上都不是（另一版：插入的节点总是红色）"])
+   ["Every node is either red or black.", "Every leaf node is red.", "If a node is red, then both of its children are black.", "None"], "B",
+   "叶子（NIL）节点是黑色的。", ["正确性质。", "错误说法，应选。", "正确性质。", "B 是错误说法，因此不选 None。"],
+   "A B", "下列关于红黑树性质的说法哪个不正确？", ["每个节点不是红色就是黑色。", "每个叶子节点都是红色。", "若节点是红色，它的两个孩子都是黑色。", "以上都不是"])
 mc(14, "rb-notcorrect", "Which of the following is not correct about red black trees.",
    ["Every inserted node is a red node.", "The root node is always a black node.", "If any two consecutive nodes are RED, then there is a violation and the tree is balanced.", "None"], "C",
    "两个连续红节点是违规，树是不平衡（imbalanced）的，要重新着色/旋转。C 说“balanced”是错的。",
@@ -572,6 +576,13 @@ mc(14, "rb-rr-black", "In a RB tree, if the uncle u of an inserted node x is bla
    ["右旋 g，交换 g 与 p 的颜色", "右旋 g，交换 g 与 u 的颜色", "左旋 g，交换 g 与 p 的颜色", "左旋 g，交换 g 与 x 的颜色"])
 mc(14, "use-color", "One of the following uses colors for balancing trees.", ["Binary search tree", "AVL", "Heaps", "Red-black trees"], "D",
    "红黑树用节点颜色维持平衡。", ["不自平衡。", "用高度。", "不是平衡 BST。", "应选。"], "A B", "下列哪一个用颜色来平衡树？", ["二叉搜索树", "AVL", "堆", "红黑树"])
+mc(14, "rb-prop-insert", "Which of the following is not correct about the properties of a red black tree?",
+   ["Every node is either red or black.", "Every leaf node is red.", "If a node is red, then both of its children are black.", "Every inserted node is always red."], "B",
+   "红黑树的 NIL 叶子是黑色。插入算法先把新节点涂成红色，再做重着色或旋转修复。",
+   ["正确。", "应选。NIL 叶子是黑色。", "正确。", "正确，指插入算法给新节点设定的初始颜色。"],
+   "B", "下列关于红黑树的说法哪个不正确？",
+   ["每个节点不是红色就是黑色。", "每个叶子节点都是红色。", "若节点是红色，它的两个孩子都是黑色。", "每个新插入的节点一开始都涂成红色。"],
+   note="题库B，第 19–20 页，第 11 题。")
 fb(14, "rb-insred", "In a red black tree, every inserted node is always ____[1] color.", ["RED"], "新节点先涂红，不改变黑高，再修复可能出现的连续红。", "A B", "在红黑树中，新插入的节点总是 ____[1] 色。")
 es(14, "rb-build", "Given the following list 1 2 3 4 5 6 7. Build a Red Black tree that is balanced in black height along any simple path.\nNB: Detailed steps will attract marks.",
    "", "A B", "用 1 2 3 4 5 6 7 依次构建红黑树，使任意简单路径黑高相同，写出详细步骤。")
@@ -603,6 +614,9 @@ es(1, "as1-perm", "(String permutation) Write a recursive method to print all th
    "", "AS1", "（字符串全排列）写一个递归方法，打印字符串的所有排列，例如 abc 的排列为 abc、acb、bac、bca、cab、cba。提示：定义 displayPermutation(String s) 和辅助方法 displayPermutation(String s1, String s2)；前者直接调用 displayPermutation(\"\", s)；后者用循环把 s2 中的一个字符移到 s1，再用新的 s1、s2 递归调用；s2 为空时打印 s1。写测试程序：让用户输入字符串并输出它的所有排列。")
 es(3, "as1-gen-product", "With the use of a generic type class, find the product of x = 5.5, and y = 7.7.", "", "AS1",
    "用泛型类求 x = 5.5 与 y = 7.7 的乘积。")
+es(2, "as1-hospital-uml", "Using a suitable UML tool, (a) recreate the hospital class diagram shown below, and (b) generate the Java classes from the diagram.",
+   "", "AS1", "用 UML 工具 (a) 重画下方医院系统的类图，(b) 从类图自动生成 Java 类。",
+   fig=["as1-hospital.png"], note="作业 1，第 4 题。附图取自原始 DOCX。")
 es(4, "as1-array-list", "State\n(a) the differences between an array and the ArrayList class.\n(b) Support your answers with program code and output from your code.", "", "AS1",
    "(a) 说明数组与 ArrayList 类的区别；(b) 用程序代码及其输出来支持你的答案。")
 es(6, "hash-class20", "Hashing (using the modulo operator): a hash table of size N = 20 stores the following items in the (k, v) format:\n    (1, 20), (2, 70), (42, 80), (4, 25), (12, 44), (14, 32), (17, 11), (13, 78), (37, 98)\n(a) Compute the hash (array index) of each key with the modulo operator.\n(b) Which entries collide? Show how all entries are stored in the bucket array.",

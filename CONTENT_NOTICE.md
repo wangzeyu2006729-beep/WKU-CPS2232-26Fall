@@ -9,8 +9,9 @@ Course metadata supplied by the repository owner:
 
 The questions were transcribed from two question-bank PDFs (`Stud_Bank.pdf` and
 `2025.12.8 stud bank DSA Bank.pdf`) and photographs of two past exam papers
-(2023/24 Spring Mid-Term and 2025 Fall) supplied by the repository owner. Figures
-in `content/img/` are cropped from those PDFs. The questions and figures remain the
+(2023/24 Spring Mid-Term and 2025 Fall) supplied by the repository owner.
+The owner also supplied the classroom and Assignment 1 sources. Figures in
+`content/img/` come from these materials. The questions and figures remain the
 materials of their respective authors and rights holders. The application's MIT
 License does not relicense those course materials or claim ownership.
 

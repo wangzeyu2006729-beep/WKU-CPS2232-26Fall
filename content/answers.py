@@ -377,6 +377,20 @@ public class Product<T extends Number> {     // 有界类型参数：T 必须是
 }""") + "<p>输出：<code>x * y = 42.35</code></p>" + \
     "<p>要点：泛型参数只能是引用类型（Double，不能写 double）；T 未限定时编译器只把它当 Object，不能直接用 *，所以写成 <code>&lt;T extends Number&gt;</code> 再调用 <code>doubleValue()</code>。</p>"
 
+A["as1-hospital-uml"] = """
+<p><b>(a) 类图。</b> 建立图中 13 个类。<code>Person</code> 是 <code>Employee</code> 和 <code>Patient</code> 的父类；
+<code>Nurse</code>、<code>AdministrativeStaff</code> 和 <code>Doctor</code> 继承 <code>Employee</code>。
+保留 <code>Patient</code>–<code>MedicalHistory</code> 与 <code>HealthTeam</code> 的空心菱形聚合，
+以及各关联的角色名和多重性。<code>primaryInsuranceCarrier</code> 是 <code>Patient</code> 的自关联；
+<code>Treatment</code> 是连接 <code>Symptom</code>–<code>Illness</code> 的关联类。</p>
+<p><b>(b) 生成代码。</b> 在 StarUML 的类模型里补上属性与方法参数的 Java 类型，把名称中的空格改为合法标识符，
+然后用 Java 扩展的 <b>Tools → Java → Generate Code</b> 从模型导出类。参考作法生成了 13 个类，
+泛化映射为 <code>extends</code>，关联角色可映射为字段。以下是其中一个生成结果的节选。</p>
+""" + code("""
+public class Patient extends Person {
+    private Patient primaryInsuranceCarrier;
+}
+""")
 A["as1-array-list"] = "<p><b>(a)</b></p>" + table(["", "数组 array", "ArrayList"], [
     ["大小", "创建时固定，不能改变", "动态增长/缩小"],
     ["元素类型", "基本类型和对象都可以", "只能放对象（基本类型靠包装类 + 自动装箱）"],
