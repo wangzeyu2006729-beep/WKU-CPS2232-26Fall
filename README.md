@@ -56,7 +56,7 @@ Lecture 12 has no matching question in the supplied banks or papers.
 
 - Practice, search, progress, bookmarks and incorrect-answer review cover the full course. Use the lecture, source and question-type filters to narrow a session.
 - Labels show lecture, type and number: `L13-TF01`, `L13-MC01`, `L13-FB01`, `L13-ES01`. Search a complete label or keyword; Chinese keywords also work.
-- True/false and choice questions are graded automatically. Questions marked **多选题** accept multiple selections. New attempts earn credit for selecting the full correct set. Existing grades keep the scoring rule in effect when the answer was submitted.
+- True/false and choice questions are graded automatically. Concept questions show short Chinese and English answers after submission. Questions marked **多选题** accept multiple selections. New attempts earn credit for selecting the full correct set. Existing grades keep the scoring rule in effect when the answer was submitted.
 - Fill and essay questions accept an optional draft. **查看答案与讲解** reveals the reference answer — essays include tree diagrams, code and step tables — then **答对了** or **需巩固** records a self-assessment. Revealing alone does not count as completion.
 - Keyboard: `1`–`6` or `A`–`F` select; `Enter` confirms; arrow keys navigate; `S` bookmarks.
 
@@ -90,7 +90,7 @@ python3 build.py                  # index.html, questions.json, translations.jso
 python3 content/pdf2232.py        # optional: question and answer PDFs in content/out/pdf (needs Google Chrome)
 ```
 
-`content/content.py` holds every question; `content/answers.py` builds essay answers; `content/trees.py` draws the BST, AVL and red-black tree diagrams. `template.html` is the interface; the shared components (`practice_ui.py`, `practice-ui.css`, `practice-ui.js`, `course-catalog.json`, `verify-ui.js`, `verify-course-flow.js`) are kept identical across the three course repositories. See [adding courses](docs/adding-courses.md).
+`content/content.py` holds every question, `content/concept_answers.json` holds the short bilingual answers, `content/answers.py` builds essay answers; `content/trees.py` draws the BST, AVL and red-black tree diagrams. `template.html` is the interface; the shared components (`practice_ui.py`, `practice-ui.css`, `practice-ui.js`, `course-catalog.json`, `verify-ui.js`, `verify-course-flow.js`) are kept identical across the three course repositories. See [adding courses](docs/adding-courses.md).
 
 ## License and attribution
 

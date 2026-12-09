@@ -1,0 +1,479 @@
+[
+  {
+    "questions": [
+      "rec-eff",
+      "as1-rec-iter"
+    ],
+    "zh": "做同样的工作时，递归有额外的函数调用和调用栈开销。递归深度为 d 时，调用栈占 O(d) 空间。",
+    "en": "For equivalent work, recursion incurs extra method-call and stack overhead. A recursion depth of d requires O(d) call-stack space."
+  },
+  {
+    "questions": [
+      "class-ref-obj",
+      "obj-ref-class",
+      "ref-var-desc"
+    ],
+    "zh": "类定义类型，对象是类的实例。引用变量保存指向对象的引用。",
+    "en": "A class defines a type. An object is an instance of a class. A reference variable holds a reference to an object."
+  },
+  {
+    "questions": [
+      "new-kw",
+      "ref-var",
+      "heap-dynamic"
+    ],
+    "zh": "`new` 在运行时分配对象、调用构造方法并返回引用。在 `Progression arithmeticProgress = new Progression()` 中，引用变量是 `arithmeticProgress`。",
+    "en": "The `new` expression allocates an object, invokes its constructor, and returns a reference. Here, `arithmeticProgress` is the reference variable."
+  },
+  {
+    "questions": [
+      "default-ctor"
+    ],
+    "zh": "类没有声明任何构造方法时，编译器提供默认构造方法。父类构造方法调用 `super()` 是另一个概念。题库原题把两者混在了一起。",
+    "en": "A default constructor is supplied by the compiler when the class declares no constructor. A call to `super()` invokes the superclass constructor."
+  },
+  {
+    "questions": [
+      "uml-comp",
+      "uml-comp-mean"
+    ],
+    "zh": "实心菱形是组合，表示强整体–部分关系，部分的生命周期由整体管理。空心菱形是聚合，部分可独立存在。菱形画在整体一端。",
+    "en": "Composition is a strong whole–part relationship shown by a filled diamond at the whole end. In aggregation, the part can exist independently and the diamond is hollow."
+  },
+  {
+    "questions": [
+      "uml-real",
+      "uml-real-mean"
+    ],
+    "zh": "泛化是 is-a 关系，实线加空心三角指向父类。实现是类实现接口，虚线加空心三角指向接口。",
+    "en": "Generalization represents an is-a relationship. A solid line with a hollow triangle points to the superclass. In realization, a dashed line with a hollow triangle points to the implemented interface."
+  },
+  {
+    "questions": [
+      "isa-partof"
+    ],
+    "zh": "is-a 表示继承，实线加空心三角指向父类。isPartOf 表示组合，实线加实心菱形，菱形画在整体一端。",
+    "en": "An is-a relationship is generalization. Draw a solid line with a hollow triangle pointing to the superclass. An isPartOf relationship is composition. Draw a solid line with a filled diamond at the whole end."
+  },
+  {
+    "questions": [
+      "gen-cast",
+      "gen-cap"
+    ],
+    "zh": "泛型让类、接口和方法使用类型参数，由编译器检查类型，减少显式强转。",
+    "en": "Generics parameterize classes, interfaces, and methods. They enable compile-time type checking and reduce the need for explicit casts."
+  },
+  {
+    "questions": [
+      "gen-prim",
+      "wrapper"
+    ],
+    "zh": "泛型实参必须是引用类型。用 `Integer` 而非 `int`。包装类属于引用类型。",
+    "en": "A type argument must be a reference type. Use `Integer` as the type argument for values of type `int`. Wrapper classes are reference types."
+  },
+  {
+    "questions": [
+      "gen-raw-flex",
+      "gen-ctor",
+      "genstack-diff"
+    ],
+    "zh": "`GenericStack<String>` 在编译期检查元素类型。`GenericStack` 是 raw type，绕过部分泛型检查。只有已经声明了 `T` 才能写 `new GenericStack<T>()`。",
+    "en": "`GenericStack<String>` checks element types at compile time. The raw type `GenericStack` bypasses some generic type checks. `new GenericStack<T>()` is valid only where `T` is in scope."
+  },
+  {
+    "questions": [
+      "print-obj"
+    ],
+    "zh": "`Object[]` 参数可以接收引用类型数组，例如 `String[]` 和 `Integer[]`。基本类型数组 `int[]` 不能传进去。",
+    "en": "An `Object[]` parameter accepts arrays of reference types, such as `String[]` and `Integer[]`. A primitive array such as `int[]` is not an `Object[]`."
+  },
+  {
+    "questions": [
+      "wildcards"
+    ],
+    "zh": "`<?>` 无界，`<? extends T>` 上界（T 或其子类型），`<? super T>` 下界（T 或其父类型）。原题选项漏掉了 `<?>`，网站按最接近的选项 C 判分。",
+    "en": "`<?>` is an unbounded wildcard. `<? extends T>` is upper-bounded and `<? super T>` is lower-bounded. `<E extends Object>` declares a type parameter."
+  },
+  {
+    "questions": [
+      "unbounded"
+    ],
+    "zh": "无界通配符是 `<?>`。原题选项漏掉了它，本站按最接近的 C 判分。`<E extends Object>` 是无界类型参数。",
+    "en": "The unbounded wildcard is `<?>`. Option C, `<E extends Object>`, declares an unbounded type parameter and is the closest listed option."
+  },
+  {
+    "questions": [
+      "iface-impl",
+      "default-kw",
+      "default-impl",
+      "iface-headers"
+    ],
+    "zh": "接口抽象方法只有声明，由实现类提供方法体。`default` 方法可以在接口里定义方法体，由实现类继承或重写。",
+    "en": "An abstract interface method has a declaration only. The implementing class supplies the body. A default method has a body in the interface and can be inherited or overridden."
+  },
+  {
+    "questions": [
+      "iface-single",
+      "iface-multi",
+      "iface-both"
+    ],
+    "zh": "接口可继承多个接口。类和抽象类最多继承一个直接父类，且可以实现多个接口。",
+    "en": "An interface can extend multiple interfaces. A class, including an abstract class, can extend only one direct superclass and can implement multiple interfaces."
+  },
+  {
+    "questions": [
+      "lambda-can",
+      "lambda-cannot",
+      "lambda-obj"
+    ],
+    "zh": "函数式接口只有一个抽象方法。Lambda 表达式提供该方法的实现，例如 `(a, b) -> a * b`。",
+    "en": "A functional interface has one abstract method. A lambda expression provides its implementation, such as `(a, b) -> a * b`."
+  },
+  {
+    "questions": [
+      "list-del-tail",
+      "list-del-mid"
+    ],
+    "zh": "`add(e)` 追加到末尾。`add(i, e)` 将下标 i 及后面的元素向后移动。`remove(i)` 将后面的元素向表头移一位。",
+    "en": "`add(e)` appends the element. `add(i, e)` shifts elements at and after index i toward the tail. `remove(i)` shifts the following elements one position toward the head."
+  },
+  {
+    "questions": [
+      "stack-adt",
+      "stack-lifo"
+    ],
+    "zh": "栈是后进先出。仅在栈顶入栈 `push`、出栈 `pop`，`peek` 查看栈顶。",
+    "en": "A stack follows LIFO, last in, first out. `push` adds to the top, `pop` removes the top, and `peek` reads the top."
+  },
+  {
+    "questions": [
+      "queue-adt",
+      "queue-fifo",
+      "queue-front"
+    ],
+    "zh": "队列是先进先出，只能从队尾入队、队头出队。",
+    "en": "A queue follows FIFO, first in, first out. Enqueue at the rear and dequeue from the front."
+  },
+  {
+    "questions": [
+      "queue-formula"
+    ],
+    "zh": "按题库图的下标约定，front 和 rear 分别指向第一个和最后一个元素，且队列非空、未绕回。元素个数是 `rear − front + 1`。",
+    "en": "When front and rear are inclusive indices in a nonempty queue without wraparound, the number of elements is `rear − front + 1`."
+  },
+  {
+    "questions": [
+      "q-vs-pq"
+    ],
+    "zh": "普通队列按进入顺序取元素，优先队列按优先级取元素。",
+    "en": "A regular queue removes elements in arrival order. A priority queue removes the element with the highest priority."
+  },
+  {
+    "questions": [
+      "lhs-dup",
+      "hs-dup",
+      "set-dup",
+      "map-dupkey",
+      "map-dupval",
+      "dup-elem",
+      "set-noequal"
+    ],
+    "zh": "Set 不允许重复元素。Map 的键唯一，值可重复。相同键再次 `put` 会替换旧值。",
+    "en": "A set contains no duplicate elements. A map has unique keys and may contain duplicate values. Putting the same key again replaces its previous value."
+  },
+  {
+    "questions": [
+      "hashmap-ord",
+      "lhm-ins",
+      "lhm-random",
+      "lhs-not",
+      "lhs-ins",
+      "treemap-asc",
+      "hs-order",
+      "ordered-ds",
+      "manager-map",
+      "sorted-ds"
+    ],
+    "zh": "`HashMap` 和 `HashSet` 无遍历顺序保证。`LinkedHashMap` 默认按插入顺序，`LinkedHashSet` 按插入顺序。`TreeMap` 按键、`TreeSet` 按元素排序。",
+    "en": "`HashMap` and `HashSet` guarantee no iteration order. `LinkedHashMap` defaults to insertion order, and `LinkedHashSet` follows insertion order. `TreeMap` sorts keys and `TreeSet` sorts elements."
+  },
+  {
+    "questions": [
+      "not-sorted-ds",
+      "not-sorted-set1",
+      "not-sorted-set2",
+      "not-sorted-set3"
+    ],
+    "zh": "`TreeSet` 是排序集合。`TreeMap` 会排序，但它属于 Map。`LinkedList` 默认不排序，它属于 List。",
+    "en": "`TreeSet` is a sorted set. `TreeMap` is a sorted map. `LinkedList` is a list and does not automatically sort its elements."
+  },
+  {
+    "questions": [
+      "lhm-access",
+      "lhm-access-true",
+      "lhm-default",
+      "lhm-params",
+      "hs-16"
+    ],
+    "zh": "16 是初始容量，0.75 是负载因子。无参和两参数构造默认按插入顺序。第三个参数为 `true` 才按访问顺序。",
+    "en": "In `LinkedHashMap(16, 0.75f)`, 16 is the initial capacity and 0.75 is the load factor. The default is insertion order. Use a third argument of `true` for access order."
+  },
+  {
+    "questions": [
+      "lf-eff",
+      "lf-cap"
+    ],
+    "zh": "课程计算题用「容量 × 负载因子」求扩容阈值。元素个数超过阈值就扩容并重新散列。负载因子更大通常意味着更多冲突。Java 实际实现的容量细节以题目所问为准。",
+    "en": "In the course model, the resize threshold is capacity times load factor. If the size exceeds the threshold, resize and rehash. Higher load factors typically increase collisions."
+  },
+  {
+    "questions": [
+      "map-size",
+      "keyset-val",
+      "map-get"
+    ],
+    "zh": "`size()` 返回键值对数量，`get(key)` 查值。`keySet()` 返回键集合，`values()` 返回可含重复值的 Collection 视图，`entrySet()` 返回键值对集合。",
+    "en": "`size()` returns the number of mappings. `get(key)` retrieves a value. `keySet()` returns the keys, `values()` the values, and `entrySet()` the key–value entries."
+  },
+  {
+    "questions": [
+      "set-iter",
+      "map-iter",
+      "hasnext"
+    ],
+    "zh": "`set.iterator()` 得到迭代器。Map 先取 `keySet()` 或 `entrySet()` 再调 `iterator()`。`hasNext()` 检查，`next()` 取出并前进。",
+    "en": "Use `set.iterator()` for a set. For a map, iterate over its `keySet()` or `entrySet()`. `hasNext()` checks for another element. `next()` returns it and advances the iterator."
+  },
+  {
+    "questions": [
+      "equals-hash"
+    ],
+    "zh": "如果两个对象 `equals` 为 true，哈希码必须相同。哈希码相同也可能只是冲突。",
+    "en": "Equal objects must have the same hash code. Equal hash codes alone do not imply equal objects."
+  },
+  {
+    "questions": [
+      "ll-node",
+      "ll-front"
+    ],
+    "zh": "节点包含数据和 `next` 引用。头插时先 `newNode.next = head`，再 `head = newNode`，时间 O(1)。",
+    "en": "A singly linked node stores data and a reference to the next node. To insert at the head, link the new node to the old head and update `head`. This takes O(1) time."
+  },
+  {
+    "questions": [
+      "heap-props",
+      "heap-shape",
+      "heap-desc"
+    ],
+    "zh": "结构性质要求完全二叉树，最后一层从左往右填。堆序性质要求最小堆父 ≤ 子，最大堆父 ≥ 子。",
+    "en": "A binary heap is a complete binary tree. Its last level is filled from left to right. In a min-heap, each parent is at most its children. In a max-heap, each parent is at least its children."
+  },
+  {
+    "questions": [
+      "heap-rel"
+    ],
+    "zh": "本题考最小堆。除根以外，每个节点的键都大于或等于其父节点的键，即父 ≤ 子。",
+    "en": "This question uses a min-heap. Every non-root key is greater than or equal to its parent key."
+  },
+  {
+    "questions": [
+      "heap-is"
+    ],
+    "zh": "图 A、B、C 都是最大堆。它们都是完全二叉树，且父节点的键大于或等于孩子。图 D 中节点 13 有右孩子却缺左孩子。",
+    "en": "Figures A, B, and C are max-heaps. Each is complete, and every parent key is at least as large as its child keys. In D, node 13 has a right child and no left child."
+  },
+  {
+    "questions": [
+      "heap-not"
+    ],
+    "zh": "图 D 中节点 13 有右孩子却缺左孩子，所以这棵树不是完全二叉树。二叉堆必须是完全二叉树。",
+    "en": "In figure D, node 13 has a right child and no left child, so the tree is not complete. A binary heap must be a complete binary tree."
+  },
+  {
+    "questions": [
+      "down-ins",
+      "down-del",
+      "heap-lastnode",
+      "heap-del-mc",
+      "heap-del"
+    ],
+    "zh": "插入时放在最后再上浮。删根时用最后一个节点补根再下沉。删除任意位置后，替换节点可能需要上浮或下沉。",
+    "en": "Insert at the end and bubble up. To remove the root, move the last node to the root and bubble down. For an arbitrary deletion, the replacement may move up or down."
+  },
+  {
+    "questions": [
+      "parent-0",
+      "parent-1"
+    ],
+    "zh": "根下标为 0：左 `2i+1`、右 `2i+2`、父 `⌊(i−1)/2⌋`。根下标为 1：左 `2i`、右 `2i+1`、父 `⌊i/2⌋`。",
+    "en": "With zero-based indexing, the left child, right child, and parent are `2i+1`, `2i+2`, and `floor((i−1)/2)`. With one-based indexing, they are `2i`, `2i+1`, and `floor(i/2)`."
+  },
+  {
+    "questions": [
+      "hash-parts"
+    ],
+    "zh": "哈希码把键映射为整数，压缩函数再把整数映射到表下标 `0…N−1`。",
+    "en": "The hash code maps a key to an integer. The compression function maps that integer to a table index from 0 to N−1."
+  },
+  {
+    "questions": [
+      "not-hash",
+      "hash-4types"
+    ],
+    "zh": "除留余数法、抽取法、平方取中法、折叠法。",
+    "en": "The four techniques are division, extraction, mid-square, and folding."
+  },
+  {
+    "questions": [
+      "dh-expr"
+    ],
+    "zh": "双重哈希用第二个哈希函数作为步长。第 j 次探测的位置是 `(h₁(key) + j × h₂(key)) mod N`。本题 `h₂(key) = 7 − key % 7`，乘法里的括号必须保留。",
+    "en": "Double hashing uses a second hash function as the step size. Probe `(h₁(key) + j × h₂(key)) mod N`. Here `h₂(key) = 7 − key % 7`, so retain the parentheses."
+  },
+  {
+    "questions": [
+      "probe-algos"
+    ],
+    "zh": "令 `h` 为初始下标，从 `j=0` 开始。线性试 `(h+j) mod N`，二次试 `(h+j²) mod N`，双重哈希试 `(h+j×h₂(key)) mod N`。遇到空位就插入，探测失败则扩容重散列。",
+    "en": "Let `h` be the starting index and start with `j=0`. Probe `(h+j) mod N` for linear probing, `(h+j²) mod N` for quadratic probing, and `(h+j×h₂(key)) mod N` for double hashing. Insert at the first empty slot. Rehash if probing fails."
+  },
+  {
+    "questions": [
+      "bs-between",
+      "bs-linear",
+      "n1-linear",
+      "n1-binary"
+    ],
+    "zh": "对有序数组，二分查找每次排除一半，最坏 O(log n)。线性查找逐个检查，最坏 O(n)。",
+    "en": "On a sorted array, binary search discards half of the remaining range at each step and takes O(log n) in the worst case. Linear search checks elements one by one and takes O(n) in the worst case."
+  },
+  {
+    "questions": [
+      "loglinear",
+      "exp-hanoi",
+      "exp-sort"
+    ],
+    "zh": "`O(log n)` 是对数，`O(n log n)` 是线性对数，`O(2ⁿ)` 是指数。汉诺塔是指数时间的典型例子。",
+    "en": "`O(log n)` is logarithmic, `O(n log n)` is linearithmic, and `O(2ⁿ)` is exponential. The Tower of Hanoi is a standard example of exponential time."
+  },
+  {
+    "questions": [
+      "hamilton"
+    ],
+    "zh": "恰好访问每个顶点一次，然后回到起点。",
+    "en": "A Hamiltonian cycle visits every vertex exactly once and returns to the starting vertex."
+  },
+  {
+    "questions": [
+      "alg-merge"
+    ],
+    "zh": "递归地切成两半，分别排序，然后把两个已排序子表归并。时间 O(n log n)。",
+    "en": "Split the list into two halves, recursively sort each half, and merge the sorted halves. Merge sort runs in O(n log n) time."
+  },
+  {
+    "questions": [
+      "qs-worst",
+      "alg-quick"
+    ],
+    "zh": "选枢轴并划分，再递归处理左右两部分。每次都选到最小或最大元素会导致不平衡，最坏 O(n²)。按题干决定取首元素或末元素。",
+    "en": "Choose a pivot, partition the list, and recursively sort the two partitions. Repeatedly choosing a minimum or maximum pivot gives highly unbalanced partitions and worst-case O(n²) time."
+  },
+  {
+    "questions": [
+      "alg-select"
+    ],
+    "zh": "每一轮在未排序区找最小元素，与未排序区的第一个元素交换。",
+    "en": "In each pass of selection sort, find the smallest element in the unsorted portion and swap it with the first unsorted element."
+  },
+  {
+    "questions": [
+      "alg-insert"
+    ],
+    "zh": "从第二个元素开始，把当前元素插入左侧有序区的正确位置，较大的元素向右移动。",
+    "en": "Starting with the second element, insert the current element into the sorted prefix and shift larger elements one position to the right."
+  },
+  {
+    "questions": [
+      "bst-dup-lt",
+      "bst-dup-le",
+      "bst-prop",
+      "bst-prop-formal",
+      "bst-rule"
+    ],
+    "zh": "按本课程约定，对每个节点，左子树的所有键都小于节点键，右子树的所有键都大于或等于它。重复键走右。",
+    "en": "Under the course convention, all keys in the left subtree are smaller than the node's key, and all keys in the right subtree are greater than or equal to it. Duplicate keys go right."
+  },
+  {
+    "questions": [
+      "bst-search"
+    ],
+    "zh": "从根开始比较目标键。相等就返回，较小去左子树，较大去右子树，走到空指针则未找到。时间 O(h)。",
+    "en": "Start at the root. Return on equality, go left for a smaller key, and go right for a larger key. A null link means the key was not found. The search takes O(h) time."
+  },
+  {
+    "questions": [
+      "bst-replace"
+    ],
+    "zh": "按课件方法，有左子树就用左子树最大节点替换，并删除原来的该节点。没有左子树时，让父节点直接接到右孩子。",
+    "en": "If the node has a left subtree, replace its key with the largest key in that subtree and remove the original predecessor. If it has no left subtree, link its parent directly to its right child."
+  },
+  {
+    "questions": [
+      "use-height",
+      "bf-formula",
+      "bf-range"
+    ],
+    "zh": "按讲义主写法，`BF = 右子树高度 − 左子树高度`，允许 −1、0、1。用高度算平衡因子，平衡因子决定是否旋转。该讲用叶子高度 1。",
+    "en": "In the course convention, the balance factor is right-subtree height minus left-subtree height. The allowed values are −1, 0, and 1. A leaf has height 1 under the course convention."
+  },
+  {
+    "questions": [
+      "avl-bf"
+    ],
+    "zh": "平衡因子直接决定是否需要旋转，节点高度用于计算平衡因子。题库答 B、C。",
+    "en": "The balance factor directly determines whether a rotation is needed. Node heights are used to compute the balance factor. Select B and C."
+  },
+  {
+    "questions": [
+      "rb-black",
+      "rb-adjred",
+      "rb-prop",
+      "rb-notcorrect",
+      "rb-samecount",
+      "use-color",
+      "rb-prop-insert"
+    ],
+    "zh": "节点是红或黑，根和 NIL 叶子是黑色。红节点的孩子都是黑色。从同一节点到其后代 NIL 的每条路径黑节点数相同。",
+    "en": "Each node is red or black. The root and NIL leaves are black. A red node has black children. All paths from a node to its descendant NIL leaves contain the same number of black nodes."
+  },
+  {
+    "questions": [
+      "rb-insred",
+      "rb-uncle-red"
+    ],
+    "zh": "新节点先涂红。若父亲和叔叔都红，把它们涂黑，祖父涂红，再从祖父向上检查。根最后涂黑。",
+    "en": "A new node is initially red. If both its parent and uncle are red, recolor them black and recolor the grandparent red. Continue checking from the grandparent and make the root black at the end."
+  },
+  {
+    "questions": [
+      "rb-case2a"
+    ],
+    "zh": "Case 2(a) 是 LR。叔叔为黑色，从祖父向下先左到父节点，再向右到新节点。先左旋父节点，再按 LL 处理。",
+    "en": "Case 2(a) is left–right. With a black uncle, the parent is a left child and x is a right child. Rotate left at the parent, then apply the LL case."
+  },
+  {
+    "questions": [
+      "rb-rl"
+    ],
+    "zh": "黑叔叔，g 的右孩子是 p，p 的左孩子是 x。先右旋 p，转成 RR，再左旋 g 并重新着色。",
+    "en": "Case 2(b) is right–left. With a black uncle, the parent is a right child and x is a left child. Rotate right at the parent, then handle the RR case."
+  },
+  {
+    "questions": [
+      "rb-ll",
+      "rb-rr-black"
+    ],
+    "zh": "LL 右旋祖父 g，RR 左旋祖父 g。两种情况都把旋上去的父节点变黑、原来的祖父变红。",
+    "en": "In LL, rotate right at the grandparent. In RR, rotate left at the grandparent. Color the promoted parent black and the former grandparent red."
+  }
+]

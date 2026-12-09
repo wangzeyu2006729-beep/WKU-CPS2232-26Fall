@@ -26,7 +26,20 @@ def option_notes(q):
     return [("应选。" if "ABCDEF"[i] in q["answer"] and not n.startswith("应选") else "") + n for i, n in enumerate(q["oe"])]
 
 
+def concept_answers():
+    cards = json.loads((ROOT / "content" / "concept_answers.json").read_text())
+    valid_keys = {q["key"] for q in QS}
+    answers = {}
+    for card in cards:
+        assert card["zh"].strip() and card["en"].strip(), card["questions"]
+        for key in card["questions"]:
+            assert key in valid_keys and key not in answers, key
+            answers[key] = {"zh": card["zh"], "en": card["en"]}
+    return answers
+
+
 def build():
+    memorization_answers = concept_answers()
     questions, translations = [], {}
     for q in QS:
         item = dict(id=q["id"], label=q["label"], key=q["key"], chapter=q["ch"] - 1, bank=q["type"], type=q["type"],
@@ -34,6 +47,8 @@ def build():
                     explanation=q["ex"], note=q["note"], references=f"Lecture {q['ch']} · {LECTURES[q['ch'] - 1][1]}",
                     review_revision=REVISION, sources=[SOURCES[s] for s in q["src"]],
                     exam={e: n for e, n in q["exam"].items()}, src=q["src"], figs=[data_uri(f) for f in q["fig"]])
+        if q["key"] in memorization_answers:
+            item["concept_answer"] = memorization_answers[q["key"]]
         if q["type"] in ("tf", "mc"):
             item["option_explanations"] = option_notes(q)
         if q["type"] == "essay":
