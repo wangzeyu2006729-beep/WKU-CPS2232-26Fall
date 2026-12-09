@@ -1,7 +1,7 @@
 """Reference-answer HTML for every essay question (shared by the website and the PDFs)."""
 import html
 from content import FINAL_2026_CONCEPT_ANSWERS
-from trees import T, svg, avl_insert, clone, RB
+from trees import T, svg, avl_insert, avl_height, avl_balance, rot_left, rot_right, clone, RB
 
 x = html.escape
 
@@ -214,25 +214,51 @@ public static Node search(Node root, int key) {
     if (key < root.value)                     // 比当前小 → 去左子树
         return search(root.left, key);
     return search(root.right, key);           // 否则 → 去右子树
-}""") + "<p>时间复杂度 O(h)，h 为树高（平衡时 O(log n)，退化成链时 O(n)）。<span class='muted'>题库A 批注的版本返回类型写成 void 却 return root，判空写成 root.value == null，已修正。</span></p>"
+}""") + "<p>Lecture 13 第 5–6 页按边计数。节点的高度是到最远后代叶子的边数，深度是根到该节点的边数。叶高为 0，根深度为 0，空树高度为 −1。树高为 h 时最多比较 h+1 次。平衡时为 O(log n)，退化成链时为 O(n)。<span class='muted'>题库A 批注的版本返回类型写成 void 却 return root，判空写成 root.value == null，已修正。</span></p>"
 
 A["bst-del20"] = "<p>20 有左孩子 → 找左子树中最右（最大）的节点 <b>19</b>，用 19 替换 20，再删去原来的 19（它没有孩子）。</p>" + \
     row(svg(T((15, (10, 8, 12), (19, (18, 16, None), 30))), 0.9, "删除 20 之后"))
 
 avl_before = T((78, (50, 48, (62, 54, None)), 88))
-for n_, m in [(avl_before, "bf=−2"), (avl_before.left, "bf=+1"), (avl_before.left.right, "bf=−1")]:
-    n_.mark = m
-A["avl78"] = """<p>高度（叶子 = 1）：48、54、88 = 1；62 = 2；50 = 3；78 = 4。<br>
-bf = h(right) − h(left)：bf(48) = bf(54) = bf(88) = 0；bf(62) = 0 − 1 = <b>−1</b>；bf(50) = 2 − 1 = <b>+1</b>；bf(78) = 1 − 3 = <b>−2</b> → 78 失衡。<br>
-78 的左孩子 50 偏右（新节点在 50 的右子树 62 下）→ <b>LR 型，双旋</b>：① 左旋 50（z = 78，y = 50，x = 62），变成 LL；② 右旋 78。</p>""" + \
-    row(svg(avl_before, 0.85, "原树"), svg(T((78, (62, (50, 48, 54), None), 88)), 0.85, "① 左旋 50"), svg(T((62, (50, 48, 54), (78, None, 88))), 0.85, "② 右旋 78，平衡")) + \
-    "<p>结果：62 为根，左 50（48, 54），右 78（右孩子 88）；bf(78) = +1，其余为 0。</p>"
+avl_first = clone(avl_before)
+avl_first.left = rot_left(avl_first.left)
+avl_after = rot_right(clone(avl_first))
+
+avl_original_nodes = [
+    avl_before, avl_before.left, avl_before.left.left,
+    avl_before.left.right, avl_before.left.right.left, avl_before.right,
+]
+avl_steps = [
+    (avl_before, "旋转前", [avl_before, avl_before.left, avl_before.left.right]),
+    (avl_first, "① 左旋 50", [avl_first, avl_first.left]),
+    (avl_after, "② 右旋 78", [avl_after, avl_after.right]),
+]
+for _, _, marked_nodes in avl_steps:
+    for node in marked_nodes:
+        node.mark = f"BF={avl_balance(node):+d}".replace("-", "−").replace("+0", "0")
+
+A["avl78"] = (
+    "<p>按 Lecture 13 第 37–41、56、58 页计算。空子树高 0，叶节点高 1。"
+    "BF = 右子树高度 − 左子树高度，负值偏左。</p>"
+    + table(
+        ["节点", "左子树高度", "右子树高度", "高度", "BF"],
+        [
+            [str(node.k), str(avl_height(node.left)), str(avl_height(node.right)),
+             str(avl_height(node)), str(avl_balance(node)).replace("-", "−")]
+            for node in avl_original_nodes
+        ],
+    )
+    + "<p>78 的 BF 为 −2，左孩子 50 的 BF 为 +1，所以失衡路径是左–右（LR）。"
+    "先左旋 50，62 成为 78 的左孩子。此时 78 的 BF 仍为 1 − 3 = −2，接着右旋 78。</p>"
+    + row(*(svg(root, 0.85, label) for root, label, _ in avl_steps))
+    + "<p>旋转后 62 为根，h(62) = 3、BF(62) = 0；78 的 BF = +1，其余节点的 BF = 0。</p>"
+)
 
 log, r, snaps = [], None, []
 for k in "a b c d e d f g i j k l".split():
     r = avl_insert(r, k, log)
     snaps.append(clone(r))
-A["avl-build"] = "<p>按字母顺序比较。第二个 d 是重复元素，插入时忽略。每次插入后自底向上算 bf = h(right) − h(left)，|bf| = 2 就旋转。元素按递增顺序插入，所以每次失衡都是 <b>RR 型 → 左旋</b>：</p><ol>" + \
+A["avl-build"] = "<p>按字母顺序比较，第二个 d 作为重复键忽略。按 Lecture 13 第 37–41、56 页，空子树高 0，叶节点高 1，BF = h(右) − h(左)。本题所有失衡点的 BF 都是 +2，属于右–右（RR）路径，对失衡节点左旋。</p><ol>" + \
     "".join(f"<li>{x(s)}</li>" for s in log) + "</ol>" + \
     row(svg(snaps[4], 0.72, "插入 e 后"), svg(snaps[6], 0.72, "插入 f 后"), svg(snaps[8], 0.72, "插入 i 后"), svg(snaps[10], 0.72, "插入 k 后")) + \
     row(svg(snaps[11], 0.9, "最终 AVL 树")) + "<p>最终：根 d；左 b(a, c)；右 i，i 的左 f(e, g)、右 k(j, l)。</p>"
@@ -244,21 +270,21 @@ for k in range(1, 8):
     snaps.append(clone(rb.root))
 A["rb-build"] = "<p>新节点一律插成红色；根据叔叔 u 的颜色决定 case（按 Lecture 14 编号）：</p><ol>" + "".join(f"<li>{x(s)}</li>" for s in log) + "</ol>" + \
     row(svg(snaps[2], 0.75, "插入 3 后"), svg(snaps[3], 0.75, "插入 4 后"), svg(snaps[4], 0.75, "插入 5 后"), svg(snaps[5], 0.75, "插入 6 后"), svg(snaps[6], 0.8, "最终（插入 7 后）")) + \
-    "<p>检查：根到每个 NIL 的路径都经过 2 个黑节点（如 2→1、2→4→3、2→4→6→5），没有相邻红节点。</p>"
+    "<p>按 Lecture 14 第 6 页检查黑高。从根之后数到黑色 NIL，2→1→NIL、2→4→3→NIL、2→4→6→5→NIL 都各数到 2 个黑节点。其余路径计数相同，且红节点的孩子都是黑色。</p>"
 
 A["rb-del-a"] = """<p>① 删除 50：v = 50 是<b>红</b>叶子 → Case 1 简单情形，直接删除，黑高不变。<br>
 ② 删除 40：v = 40 是黑叶子，顶替它的 u = NIL（黑）→ Black + Black = <b>DB（双黑）</b>（Case 2）。<br>
 ③ DB 的兄弟 s = 20 是黑色，且两个孩子都是黑（NIL）→ <b>Case 3b</b>：s 变红（B − B = R），双黑上推给父亲 30：30 原为黑 → B + B = DB；30 是根 → <b>Case 3d</b>：根的双黑直接变单黑。</p>""" + \
     row(svg(T((30, (20, None, None, "B"), (40, None, (50, None, None, "R"), "B"), "B")), 0.8, "原树 (a)"), svg(T((30, (20, None, None, "B"), (40, None, None, "B"), "B")), 0.8, "删 50"),
         svg(T((30, (20, None, None, "B"), ("NIL", None, None, "DB"), "B")), 0.8, "删 40 → DB"), svg(T((30, (20, None, None, "R"), None, "B")), 0.8, "结果")) + \
-    "<p>检查：根到每个 NIL 的路径都只经过 1 个黑节点（30），没有相邻红节点。</p>"
+    "<p>从根之后数到黑色 NIL，每条路径各有 1 个黑节点，即末端的 NIL。红节点的孩子都是黑色。</p>"
 A["rb-del-b"] = """<p>① 删除 29：红叶子，直接删除。<br>
 ② 删除 28：黑叶子，NIL 顶替 → <b>DB</b>（在 25 的右孩子位置）。<br>
 ③ 兄弟 s = 15 是黑色，两个孩子都是黑 → <b>Case 3b</b>：s = 15 变红；父亲 25 是<b>红</b> → red + double black = single black，25 变黑，结束（不再上推）。</p>""" + \
     row(svg(T((30, (25, (15, None, None, "B"), (28, None, (29, None, None, "R"), "B"), "R"), (100, None, None, "B"), "B")), 0.8, "原树 (b)"),
         svg(T((30, (25, (15, None, None, "B"), ("NIL", None, None, "DB"), "R"), (100, None, None, "B"), "B")), 0.8, "删 29、删 28 → DB"),
         svg(T((30, (25, (15, None, None, "R"), None, "B"), (100, None, None, "B"), "B")), 0.8, "结果")) + \
-    "<p>检查：根到每个 NIL 的路径都经过 2 个黑节点（30→25、30→100），没有相邻红节点。</p>"
+    "<p>从根之后数到黑色 NIL，经过 25 与经过 100 的路径都各有 2 个黑节点，包括末端的 NIL。红节点的孩子都是黑色。</p>"
 
 A["left-rotate"] = """<p>LEFT-ROTATE 把 x 的右孩子 y 提上来，x 下沉成为 y 的左孩子；中序顺序 α x β y γ 不变。</p>
 <p>第 1 行：y 指向 x 的右孩子。<br>第 2 行：把 y 的左子树 β 挂成 x 的右子树。<br>第 3–4 行：若 β 非空，把 β 的父指针改为 x。<br>

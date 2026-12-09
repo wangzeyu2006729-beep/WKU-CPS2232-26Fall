@@ -72,9 +72,15 @@ def svg(root, scale=1.0, label=None):
     return "".join(out)
 
 
-# ---------------- AVL (balance factor = h(right) - h(left); leaf height 1) ----------------
-def h(n):
-    return 0 if n is None else 1 + max(h(n.left), h(n.right))
+# Lecture 13, pp. 37–41: empty subtree height 0, leaf height 1, and right-minus-left BF.
+def avl_height(node):
+    if node is None:
+        return 0
+    return 1 + max(avl_height(node.left), avl_height(node.right))
+
+
+def avl_balance(node):
+    return avl_height(node.right) - avl_height(node.left)
 
 
 def rot_left(x):
@@ -99,7 +105,7 @@ def avl_insert(root, k, log):
         root.left = avl_insert(root.left, k, log)
     else:
         root.right = avl_insert(root.right, k, log)
-    bf = h(root.right) - h(root.left)
+    bf = avl_balance(root)
     if bf < -1:
         if k < root.left.k:
             log.append(f"插入 {k}：节点 {root.k} bf={bf}，LL 型 → 右旋 {root.k}")

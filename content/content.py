@@ -503,10 +503,10 @@ mc(13, "bst-prop", "Which of the following satisfies the BST property?",
    ["左边方向反了。", "左右都反了。", "应选。", "左边方向反了。"], "A B", "下列哪一个满足 BST 性质？",
    ["∀parent → lChild > Parent ≤ rChild", "∀parent → lChild ≥ Parent ≥ rChild", "∀parent → lChild < Parent ≤ rChild", "∀parent → lChild ≥ Parent ≤ rChild"])
 mc(13, "use-height", "One of the following uses height(s) for balancing trees.", ["Red-black trees", "Binary search trees", "AVL trees", "Priority heap"], "C",
-   "AVL 树用左右子树高度差（平衡因子）判断是否旋转。", ["用颜色。", "普通 BST 不自平衡。", "应选。", "堆不是平衡 BST。"], "A B",
+   "Lecture 13 第 37–41、54 页用左右子树的高度算平衡因子，再用 |BF| 判断是否旋转。", ["用颜色。", "普通 BST 不自平衡。", "应选。", "堆不是平衡 BST。"], "A B",
    "下列哪一个用高度来平衡树？", ["红黑树", "二叉搜索树", "AVL 树", "优先堆"])
 mc(13, "avl-bf", "In AVL trees, ______ is used to balance a tree.", ["node color", "node balance factor", "node height", "node depth"], "BC",
-   "B、C 都对。AVL 每个节点保存高度，由左右子树高度算出平衡因子，平衡因子超出 {−1, 0, 1} 就旋转。平衡因子是直接判据，高度是它的依据；L13-MC02 也把“用高度平衡”的树答作 AVL。",
+   "依据 Lecture 13 第 37–41、54 页，平衡因子是直接判据（B），节点高度用于计算平衡因子（C）。深度是根到节点的边数。",
    ["红黑树用颜色。", "应选。直接决定是否旋转、做哪种旋转。", "应选。节点保存高度，平衡因子由高度算出。", "深度无关。"], "B",
    "在 AVL 树中，______ 用于平衡树。", ["节点颜色", "节点平衡因子", "节点高度", "节点深度"])
 _bst_formulas = [
@@ -525,10 +525,10 @@ fb(13, "bst-replace", "A node that is deleted from a binary search tree is repla
    ["the largest node in its left subtree, or its right child if there is no left subtree"],
    "Lecture 13 的做法：Case 1 无左孩子 → 父节点直接连右孩子；Case 2 有左孩子 → 用左子树最右节点替换。", "A B", "从 BST 中删除的节点由 ____[1] 替换。")
 fb(13, "bf-formula", "In an AVL tree, the balance factor formula is given as ____[1].", ["height(rightSubtree) − height(leftSubtree)"],
-   "课上主写法 bf = h(right) − h(left)；讲义也提到可以用 left − right。", "A B", "AVL 树中平衡因子的公式是 ____[1]。")
-fb(13, "bf-range", "The range of values of the balance factor in an AVL is ____[1].", ["{−1, 0, 1}"], "超出这个范围就要旋转。", "A B", "AVL 中平衡因子的取值范围是 ____[1]。")
+   "Lecture 13 第 37–41 页和第 56 页的实现采用右减左，正值偏右，负值偏左。第 47–50 页的示例明确采用左减右，正负号相反，|BF| ≤ 1 的平衡条件一致。", "A B", "AVL 树中平衡因子的公式是 ____[1]。")
+fb(13, "bf-range", "The range of values of the balance factor in an AVL is ____[1].", ["{−1, 0, 1}"], "Lecture 13 第 37–39 页。节点平衡当且仅当 |BF| ≤ 1，两种差值写法的允许范围相同。", "A B", "AVL 中平衡因子的取值范围是 ____[1]。")
 fb(13, "avl60", "Given the following AVL tree\ni) The height of the node 100 is ____[1]\nii) Balance factor of node 60 is ____[2]\niii) Because of the balance factor node 60 is ____[3] heavy.",
-   ["3", "1", "right"], "AVL 一章按节点数算高度（叶子 = 1）：100 → 67 → 87，高度 3；55 子树高 2。bf(60) = 3 − 2 = 1，bf ≥ +1 为 right-heavy。（BST 一章定义单节点高度 0，若按那个算 height(100) = 2，bf 不变。）",
+   ["3", "1", "right"], "本题对应 Lecture 13 第 39 页的 AVL 图，并沿用第 40 页的计数（空子树 0、叶节点 1）。100 → 67 → 87 有 3 个实际节点，所以 h(100) = 3。h(55) = 2，BF(60) = h(右) − h(左) = 3 − 2 = +1，偏右。",
    "A B", "给定 AVL 树：i) 节点 100 的高度 ____[1]；ii) 节点 60 的平衡因子 ____[2]；iii) 根据平衡因子，节点 60 是 ____[3] heavy。", fig=["avl60.png"])
 fb(13, "bst115", "As a BST, if node 115 is deleted what node replaces it?  ____[1]", ["32"],
    "115 有左子树（13 → 20 → 32），左子树最右节点是 32。若用右子树最小节点则是 200，但课上规则是左子树最右。", "A B",
@@ -548,7 +548,7 @@ es(13, "avl-build", "Using the following list of elements, construct an AVL tree
 
 # =====================================================================  L14 红黑树
 tf(14, "rb-black", "In a red black tree, every simple path from a node to a descendant leaf node contains the same number of black nodes.", "T",
-   "红黑树性质：从任一节点到其后代叶子（NIL）的每条简单路径上黑节点数相同（black height）。", "A B",
+   "Lecture 14 第 6 页。红黑树的黑高性质要求从同一节点到各后代 NIL 的路径上黑节点数相等。", "A B",
    "在红黑树中，从一个节点到其后代叶子的每条简单路径包含相同数量的黑色节点。")
 tf(14, "rb-adjred", "In a red black tree, two adjacent nodes can be red.", "F",
    "红节点的孩子必须是黑色，不能有两个相邻（父子）红节点；出现即违规，需要重新着色或旋转。", "A B", "在红黑树中，两个相邻节点可以都是红色。")

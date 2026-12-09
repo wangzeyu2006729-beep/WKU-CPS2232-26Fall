@@ -262,11 +262,17 @@
   {
     "questions": [
       "heap-props",
-      "heap-shape",
-      "heap-desc"
+      "heap-shape"
     ],
     "zh": "结构性质要求完全二叉树，最后一层从左往右填。堆序性质要求最小堆父 ≤ 子，最大堆父 ≥ 子。",
     "en": "A binary heap is a complete binary tree. Its last level is filled from left to right. In a min-heap, each parent is at most its children. In a max-heap, each parent is at least its children."
+  },
+  {
+    "questions": [
+      "heap-desc"
+    ],
+    "zh": "二叉堆是满足堆序性质的完全二叉树。Lecture 8 第 44–46 页按边算高度和深度，叶节点高度为 0，根节点深度为 0。",
+    "en": "A binary heap is a complete binary tree with the heap-order property. Lecture 8, pp. 44–46, counts edges for height and depth. A leaf has height 0 and the root has depth 0."
   },
   {
     "questions": [
@@ -413,8 +419,8 @@
     "questions": [
       "bst-search"
     ],
-    "zh": "从根开始比较目标键。相等就返回，较小去左子树，较大去右子树，走到空指针则未找到。时间 O(h)。",
-    "en": "Start at the root. Return on equality, go left for a smaller key, and go right for a larger key. A null link means the key was not found. The search takes O(h) time."
+    "zh": "从根开始比较目标键。相等就返回，较小去左子树，较大去右子树，走到空指针则未找到。Lecture 13 第 5–6 页中，height 是到最远后代叶子的边数，depth 是根到节点的边数。叶高为 0，根深度为 0。最多比较 h+1 次。",
+    "en": "Start at the root. Return on equality, go left for a smaller key, and go right for a larger key. A null link means the key was not found. In Lecture 13, pp. 5–6, height counts edges to the farthest descendant leaf and depth counts edges from the root. A leaf has height 0 and the root has depth 0. The search makes at most h+1 key comparisons."
   },
   {
     "questions": [
@@ -429,15 +435,15 @@
       "bf-formula",
       "bf-range"
     ],
-    "zh": "按讲义主写法，`BF = 右子树高度 − 左子树高度`，允许 −1、0、1。用高度算平衡因子，平衡因子决定是否旋转。该讲用叶子高度 1。",
-    "en": "In the course convention, the balance factor is right-subtree height minus left-subtree height. The allowed values are −1, 0, and 1. A leaf has height 1 under the course convention."
+    "zh": "Lecture 13 第 37–41、56 页用 `BF = h(右) − h(左)`，正值偏右，负值偏左。第 47–50 页的例题用左减右，符号反过来。两种写法都以 `|BF| ≤ 1` 为平衡条件。",
+    "en": "Lecture 13, pp. 37–41 and 56, uses `BF = h(right) − h(left)`. Positive means right-heavy, and negative means left-heavy. The examples on pp. 47–50 use left minus right. Both use `|BF| ≤ 1` for balance."
   },
   {
     "questions": [
       "avl-bf"
     ],
-    "zh": "平衡因子直接决定是否需要旋转，节点高度用于计算平衡因子。题库答 B、C。",
-    "en": "The balance factor directly determines whether a rotation is needed. Node heights are used to compute the balance factor. Select B and C."
+    "zh": "Lecture 13 第 37–41、54 页。平衡因子直接决定是否需要旋转，节点高度用于计算平衡因子。节点深度按根到该节点的边数算。此题选 B、C。",
+    "en": "Lecture 13, pp. 37–41 and 54. The balance factor is the direct criterion, and node height is used to calculate it. Depth counts edges from the root. Select B and C."
   },
   {
     "questions": [
