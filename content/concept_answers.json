@@ -350,11 +350,17 @@
   {
     "questions": [
       "loglinear",
-      "exp-hanoi",
-      "exp-sort"
+      "exp-hanoi"
     ],
     "zh": "`O(log n)` 是对数，`O(n log n)` 是线性对数，`O(2ⁿ)` 是指数。汉诺塔是指数时间的典型例子。",
     "en": "`O(log n)` is logarithmic, `O(n log n)` is linearithmic, and `O(2ⁿ)` is exponential. The Tower of Hanoi is a standard example of exponential time."
+  },
+  {
+    "questions": [
+      "exp-sort"
+    ],
+    "zh": "本题的 sort 指常见排序算法，按最坏时间的紧确增长率理解。归并排序是 Θ(n log n)，快速排序最坏是 Θ(n²)。",
+    "en": "The question asks for a tight worst-case growth rate. Merge sort is Θ(n log n), and quicksort has a worst case of Θ(n²)."
   },
   {
     "questions": [

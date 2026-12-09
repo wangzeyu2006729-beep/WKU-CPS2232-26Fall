@@ -1022,7 +1022,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "to create (instantiate) a new Progression object: allocate memory for it on the heap, call the constructor, and return its reference"
+    "to create a Progression object, call its constructor, and return its reference"
    ],
    "explanation": "new 创建对象：在堆上分配内存、调用构造方法，并把对象的引用（地址）返回给引用变量 arithmeticProgress。",
    "note": "",
@@ -1100,7 +1100,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "a variable that holds the address (reference / memory location) of an object rather than the object itself"
+    "a variable that holds a reference to an object"
    ],
    "explanation": "引用变量存放的是对象在堆中的地址，通过它访问对象。",
    "note": "",
@@ -1209,7 +1209,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "a strong whole-part (isPartOf) relationship: the part cannot exist without the whole and shares its lifetime"
+    "a strong whole–part relationship in which the whole controls the lifetime of its parts"
    ],
    "explanation": "组合是强的整体-部分关系，部分不能脱离整体独立存在，例如 bird 与 wings、car 与 engine。",
    "note": "",
@@ -1248,7 +1248,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "realization (interface implementation)"
+    "realization"
    ],
    "explanation": "虚线 + 空心三角箭头 = realization（实现），箭头指向被实现的接口；实线 + 空心三角是继承（generalization）。",
    "note": "",
@@ -1283,7 +1283,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "a class implements an interface (the arrow points to the interface)"
+    "that a class implements an interface"
    ],
    "explanation": "表示类实现（implements）某个接口。",
    "note": "",
@@ -1928,7 +1928,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "reference (object)"
+    "reference"
    ],
    "explanation": "包装类（Integer、Double、Character…）把基本类型包装成对象，属于引用类型，可以放进泛型集合。",
    "note": "",
@@ -1967,7 +1967,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "parameterize types (define classes, interfaces and methods with type parameters)"
+    "parameterize types"
    ],
    "explanation": "泛型就是把类型参数化：定义时用类型参数 <T>，使用时代入具体类型，由编译器检查类型。",
    "note": "",
@@ -2002,9 +2002,9 @@
    "options": [],
    "answer": null,
    "answers": [
-    "upper bounded wildcard (T or a subtype of T)",
+    "an upper-bounded wildcard",
     "ArrayList<? extends Number> list = new ArrayList<Integer>();",
-    "lower bounded wildcard (T or a supertype of T)",
+    "a lower-bounded wildcard",
     "ArrayList<? super Integer> list = new ArrayList<Number>();"
    ],
    "explanation": "extends 设上界，接受 T 及其子类；super 设下界，接受 T 及其父类。",
@@ -2869,7 +2869,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "the implementation (method body) is provided by the class that implements the interface"
+    "the implementing class provides the method body"
    ],
    "explanation": "接口只声明“能做什么”，由实现类决定“怎么做”。",
    "note": "",
@@ -3551,7 +3551,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "LIFO (last in, first out)"
+    "last in, first out (LIFO)"
    ],
    "explanation": "栈只在栈顶 push / pop，后进先出。",
    "note": "",
@@ -3586,7 +3586,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "FIFO (first in, first out)"
+    "first-in, first-out (FIFO) rule"
    ],
    "explanation": "队列在 rear 入队、在 front 出队，先进先出。",
    "note": "",
@@ -5858,9 +5858,9 @@
    "options": [],
    "answer": null,
    "answers": [
-    "16 × 0.75 = 12 (when the number of elements exceeds 12, the capacity doubles to 32)"
+    "12"
    ],
-   "explanation": "阈值 = 容量 × 负载因子。",
+   "explanation": "16 × 0.75 = 12。元素数超过 12 时，按题意容量从 16 翻倍到 32。",
    "note": "",
    "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
    "review_revision": "2026-10-27.1",
@@ -5951,7 +5951,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "7.5 (i.e. when the 8th element is added)"
+    "7.5"
    ],
    "explanation": "按题目给的容量：10 × 0.75 = 7.5，元素个数超过 7.5，即加入第 8 个元素时扩容。注意真实的 java.util.HashSet 会把容量取到 2 的幂：new HashSet<>(10, 0.75f) 实际容量 16，阈值 (int)(16 × 0.75) = 12，插入第 13 个元素时从 16 扩到 32。",
    "note": "",
@@ -5982,7 +5982,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "Set (HashSet)"
+    "Set"
    ],
    "explanation": "这正是 Set 不含重复元素的定义。",
    "note": "",
@@ -6087,7 +6087,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "map.keySet() — returns the set of keys [1, 2, 3, 4]"
+    "map.keySet()"
    ],
    "explanation": "注意 Map 没有 add 方法，应为 put。keySet() 返回所有键组成的 Set。",
    "note": "",
@@ -6118,7 +6118,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "map.keySet().iterator() (or map.entrySet().iterator())"
+    "map.keySet().iterator()"
    ],
    "explanation": "Map 本身没有 iterator()，要先取 keySet() 或 entrySet() 视图。",
    "note": "",
@@ -6153,7 +6153,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "hasNext() checks whether there are more elements; next() returns the next element and advances the iterator"
+    "to check for another element with hasNext() and retrieve it with next()"
    ],
    "explanation": "典型写法：while (it.hasNext()) System.out.println(it.next());",
    "note": "",
@@ -6302,7 +6302,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "the elements after it one position towards the head of the list, filling the gap (size decreases by 1, order is kept)"
+    "the subsequent elements one position toward the head"
    ],
    "explanation": "对数组实现的表（ArrayList / 课上的 MyArrayList），删除中间元素后，后面的元素依次向表头方向移动一位，size 减 1，时间 O(n)。如果是链表（LinkedList），只需修改前驱节点的 next 指针，不需要移动元素。",
    "note": "",
@@ -6781,7 +6781,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "the last node (then down-heap bubbling)"
+    "the last node"
    ],
    "explanation": "保持完全二叉树形状，再下沉恢复堆序。",
    "note": "",
@@ -6816,8 +6816,8 @@
    "options": [],
    "answer": null,
    "answers": [
-    "relational property (heap-order)",
-    "structural property (complete binary tree)"
+    "relational property",
+    "structural property"
    ],
    "explanation": "关系性质规定父子键的大小关系；结构性质要求是完全二叉树。",
    "note": "",
@@ -8163,7 +8163,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "log-linear (linearithmic) time complexity"
+    "linearithmic time complexity"
    ],
    "explanation": "归并排序、快速排序（平均）都是 O(n log n)。",
    "note": "",
@@ -8198,7 +8198,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "Towers of Hanoi / recursive Fibonacci (exponential time)"
+    "the Tower of Hanoi"
    ],
    "explanation": "O(2ⁿ) 是指数时间，例如汉诺塔（移动 2ⁿ − 1 次，Lecture 1），以及 Lecture 10 举的递归求 Fibonacci。",
    "note": "",
@@ -8231,7 +8231,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "no common sorting algorithm (O(2ⁿ) is exponential, e.g. Towers of Hanoi)"
+    "no common"
    ],
    "explanation": "题库A第 2 页与题库B第 21 页问的是 “… sort”。常见排序的最坏时间通常是 O(n²) 或 O(n log n)，本题的指数式不是这类排序的紧确数量级。",
    "note": "",
@@ -8247,8 +8247,8 @@
     "B"
    ],
    "concept_answer": {
-    "zh": "`O(log n)` 是对数，`O(n log n)` 是线性对数，`O(2ⁿ)` 是指数。汉诺塔是指数时间的典型例子。",
-    "en": "`O(log n)` is logarithmic, `O(n log n)` is linearithmic, and `O(2ⁿ)` is exponential. The Tower of Hanoi is a standard example of exponential time."
+    "zh": "本题的 sort 指常见排序算法，按最坏时间的紧确增长率理解。归并排序是 Θ(n log n)，快速排序最坏是 Θ(n²)。",
+    "en": "The question asks for a tight worst-case growth rate. Merge sort is Θ(n log n), and quicksort has a worst case of Θ(n²)."
    },
    "zh": {
     "text": "时间复杂度 O(2ⁿ) 适用于 ____[1] 排序。",
@@ -8397,9 +8397,9 @@
    "options": [],
    "answer": null,
    "answers": [
-    "20000 × 20001 / 2 = 200,010,000"
+    "200,010,000"
    ],
-   "explanation": "公式 1 + 2 + … + n = n(n+1)/2。",
+   "explanation": "用 n(n+1)/2 求和。20,000 × 20,001 / 2 = 200,010,000。",
    "note": "",
    "references": "Lecture 10 · Analysis of Algorithms (Ch22)",
    "review_revision": "2026-10-27.1",
@@ -8428,9 +8428,9 @@
    "options": [],
    "answer": null,
    "answers": [
-    "9000 × 9001 / 2 = 40,504,500"
+    "40,504,500"
    ],
-   "explanation": "公式 n(n+1)/2。",
+   "explanation": "用 n(n+1)/2 求和。9,000 × 9,001 / 2 = 40,504,500。",
    "note": "",
    "references": "Lecture 10 · Analysis of Algorithms (Ch22)",
    "review_revision": "2026-10-27.1",
@@ -9196,7 +9196,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "for any node: leftChild < parent ≤ rightChild"
+    "left-subtree keys < the node’s key ≤ right-subtree keys"
    ],
    "explanation": "左子树所有元素小于它，右子树所有元素大于等于它。",
    "note": "",
@@ -9231,7 +9231,7 @@
    "options": [],
    "answer": null,
    "answers": [
-    "the rightmost (largest) node of its left subtree; if it has no left child, its parent is linked to its right child"
+    "the largest node in its left subtree, or its right child if there is no left subtree"
    ],
    "explanation": "Lecture 13 的做法：Case 1 无左孩子 → 父节点直接连右孩子；Case 2 有左孩子 → 用左子树最右节点替换。",
    "note": "",

@@ -97,14 +97,14 @@ tf(2, "default-ctor", "Default constructors must be the first statement in its m
    "A B M24", "默认构造方法必须是其方法体中的第一条语句。", exam={"M24": "4"},
    note="题库A 批注为 True，24春期中第 4 题学生也选了 True（该页 Part A 得 75/85，照片上没有逐题对错标记）。本站按 Java 的实际规则判 False；如果考试照题库给分，那是把题意理解成“编译器插入的 super() 是第一条语句”。")
 fb(2, "new-kw", "Given the following statement\n    Progression arithmeticProgress = new Progression();\nThe function (job) of the new keyword is ____[1].",
-   ["to create (instantiate) a new Progression object: allocate memory for it on the heap, call the constructor, and return its reference"],
+   ["to create a Progression object, call its constructor, and return its reference"],
    "new 创建对象：在堆上分配内存、调用构造方法，并把对象的引用（地址）返回给引用变量 arithmeticProgress。",
    "A B M24", "给定语句 Progression arithmeticProgress = new Progression(); new 关键字的作用是 ____[1]。", exam={"M24": "26"})
 fb(2, "ref-var", "Given the following statement\n    Progression arithmeticProgress = new Progression();\nReference variable in the statement is ____[1].",
    ["arithmeticProgress"], "引用变量是等号左边保存对象地址的变量名 arithmeticProgress；Progression 是类型。",
    "A B M24", "上述语句中的引用变量是 ____[1]。", exam={"M24": "27"})
 fb(2, "ref-var-desc", "A reference variable can be described as ____[1].",
-   ["a variable that holds the address (reference / memory location) of an object rather than the object itself"],
+   ["a variable that holds a reference to an object"],
    "引用变量存放的是对象在堆中的地址，通过它访问对象。",
    "A B", "引用变量可以描述为 ____[1]。")
 fb(2, "heap-dynamic", "During program execution, a heap could be described as ____[1] memory allocation.",
@@ -114,14 +114,14 @@ fb(2, "uml-comp", "The given symbol  ──────◆  (solid line with a f
    ["composition"], "实心菱形 = composition（组合）；空心菱形 = aggregation（聚合）。",
    "A B F25", "UML 图中给出的符号（实线 + 实心菱形）称为 ____[1]。", exam={"F25": "23"}, fig=["uml_comp.png"])
 fb(2, "uml-comp-mean", "In the above (composition symbol), the meaning of the symbol is stated as ____[1].",
-   ["a strong whole-part (isPartOf) relationship: the part cannot exist without the whole and shares its lifetime"],
+   ["a strong whole–part relationship in which the whole controls the lifetime of its parts"],
    "组合是强的整体-部分关系，部分不能脱离整体独立存在，例如 bird 与 wings、car 与 engine。",
    "A B F25", "上题中该（组合）符号的含义是 ____[1]。", exam={"F25": "24"})
 fb(2, "uml-real", "The given symbol  - - - - -▷  (dashed line with a hollow triangle) in a UML diagram is known as ____[1].",
-   ["realization (interface implementation)"], "虚线 + 空心三角箭头 = realization（实现），箭头指向被实现的接口；实线 + 空心三角是继承（generalization）。",
+   ["realization"], "虚线 + 空心三角箭头 = realization（实现），箭头指向被实现的接口；实线 + 空心三角是继承（generalization）。",
    "A B", "UML 图中给出的符号（虚线 + 空心三角）称为 ____[1]。", fig=["uml_real.png"])
 fb(2, "uml-real-mean", "In the above (realization symbol), the meaning of the symbol is stated as ____[1].",
-   ["a class implements an interface (the arrow points to the interface)"], "表示类实现（implements）某个接口。",
+   ["that a class implements an interface"], "表示类实现（implements）某个接口。",
    "A B", "上题中该（实现）符号的含义是 ____[1]。")
 
 # =====================================================================  L3 泛型
@@ -153,15 +153,15 @@ mc(3, "unbounded", "Which of the following is termed as an unbounded generic wil
    ["下界（lower bounded）通配符：E 或 E 的父类。", "上界（upper bounded）通配符：E 或 E 的子类，不是无界。", "无界类型参数，等价于 <E>；不是通配符，但在这些选项里最接近“无界”。", "写法本身不合法。"],
    "A B F25", "下列哪一个被称为无界泛型通配符？", ["< ? super E >", "< ? extends E >", "< E extends Object >", "< Object extends E >"],
    exam={"F25": "14"})
-fb(3, "wrapper", "Wrapper classes are ____[1] types.", ["reference (object)"],
+fb(3, "wrapper", "Wrapper classes are ____[1] types.", ["reference"],
    "包装类（Integer、Double、Character…）把基本类型包装成对象，属于引用类型，可以放进泛型集合。",
    "A B M24", "包装类是 ____[1] 类型。", exam={"M24": "28"})
-fb(3, "gen-cap", "Generics is the capability to ____[1].", ["parameterize types (define classes, interfaces and methods with type parameters)"],
+fb(3, "gen-cap", "Generics is the capability to ____[1].", ["parameterize types"],
    "泛型就是把类型参数化：定义时用类型参数 <T>，使用时代入具体类型，由编译器检查类型。",
    "A B", "泛型是 ____[1] 的能力。")
 fb(3, "wildcards", "Identify the following wildcard notations and give examples of each:\n<? extends T> is ____[1], e.g. ____[2];\n<? super T> is ____[3], e.g. ____[4].",
-   ["upper bounded wildcard (T or a subtype of T)", "ArrayList<? extends Number> list = new ArrayList<Integer>();",
-    "lower bounded wildcard (T or a supertype of T)", "ArrayList<? super Integer> list = new ArrayList<Number>();"],
+   ["an upper-bounded wildcard", "ArrayList<? extends Number> list = new ArrayList<Integer>();",
+    "a lower-bounded wildcard", "ArrayList<? super Integer> list = new ArrayList<Number>();"],
    "extends 设上界，接受 T 及其子类；super 设下界，接受 T 及其父类。",
    "A B", "说出下列通配符的名称并各举一例：<? extends T> 是 ____[1]，例如 ____[2]；<? super T> 是 ____[3]，例如 ____[4]。")
 
@@ -189,7 +189,7 @@ tf(4, "list-del-tail", "Deletion from a list shifts elements towards the tail of
    "从数组表中删除一个元素后，它后面的元素都向表头（head）方向前移一位来填补空位，不是向表尾移动。",
    "A B M24", "从列表中删除元素会使元素向表尾方向移动。", exam={"M24": "9"})
 fb(4, "iface-headers", "Methods declared in interfaces are just method headers because ____[1].",
-   ["the implementation (method body) is provided by the class that implements the interface"],
+   ["the implementing class provides the method body"],
    "接口只声明“能做什么”，由实现类决定“怎么做”。", "A B M24", "接口中声明的方法只是方法头，因为 ____[1]。", exam={"M24": "24"})
 fb(4, "alist-1", "Given the following code snippet:\n    ArrayList<Integer> list = new ArrayList<>();\n    list.add(23);\n    list.add(12);\n    list.add(37);\n    list.add(2,10);\nThe output is ____[1].",
    ["[23, 12, 10, 37]"], "add(e) 追加到末尾：[23, 12, 37]；add(2, 10) 插到下标 2，原来的 37 后移：[23, 12, 10, 37]。（原题把 new 印成了 newe）",
@@ -201,9 +201,9 @@ es(4, "lambda-mult", "Here is a functional interface code:\n\npublic interface N
    "", "A B M24", "给出函数式接口 NumberMultiply（方法 double mult(double a, double b)），用 Lambda 表达式实现它，并用 2 和 3 调用。", exam={"M24": "35"})
 
 # =====================================================================  L5 栈与队列
-fb(5, "stack-lifo", "The principle of stack operation is ____[1].", ["LIFO (last in, first out)"],
+fb(5, "stack-lifo", "The principle of stack operation is ____[1].", ["last in, first out (LIFO)"],
    "栈只在栈顶 push / pop，后进先出。", "A B", "栈操作的原则是 ____[1]。")
-fb(5, "queue-fifo", "Queues operate the principle of a ____[1].", ["FIFO (first in, first out)"],
+fb(5, "queue-fifo", "Queues operate the principle of a ____[1].", ["first-in, first-out (FIFO) rule"],
    "队列在 rear 入队、在 front 出队，先进先出。", "A B", "队列遵循 ____[1] 原则。")
 fb(5, "queue-front", "Deletion is only possible at ____[1] end of a queue.", ["the front"],
    "出队（dequeue）只能在 front 端；入队（enqueue）在 rear（back）端。", "A B F25", "队列只能在 ____[1] 端删除。", exam={"F25": "25"})
@@ -304,28 +304,28 @@ fb(6, "lf-cap", "____[1] and ____[2] is used to determine at what point the size
    ["load factor", "capacity"], "阈值 = capacity × load factor，元素数超过阈值时容量翻倍（rehashing）。2024 春期中判对。",
    "A B M24", "____[1] 和 ____[2] 用来决定数组何时动态翻倍。", exam={"M24": "25"})
 fb(6, "lf-calc", "Give a simple calculation to explain at what point the size of an array (default capacity 16, load factor 0.75) is doubled.\nThreshold = ____[1]",
-   ["16 × 0.75 = 12 (when the number of elements exceeds 12, the capacity doubles to 32)"], "阈值 = 容量 × 负载因子。",
+   ["12"], "16 × 0.75 = 12。元素数超过 12 时，按题意容量从 16 翻倍到 32。",
    "A B", "用简单计算说明数组何时翻倍（默认容量 16，负载因子 0.75）。阈值 = ____[1]")
 fb(6, "hs-28", "In a HashSet, if the initial capacity = 28, and load factor = 0.75. The data structure will double its capacity at ____[1].",
    ["21"], "按题目给的容量：28 × 0.75 = 21，元素个数超过 21 时容量翻倍。注意真实的 java.util.HashSet 会把容量取到不小于它的 2 的幂：new HashSet<>(28, 0.75f) 实际容量 32，阈值 32 × 0.75 = 24，插入第 25 个元素时扩到 64。", "A B", "HashSet 初始容量 28、负载因子 0.75，容量在 ____[1] 时翻倍。")
 fb(6, "hs-24", "In a HashSet, if the initial capacity = 24, and load factor = 0.75. The data structure will double its capacity at ____[1].",
    ["18"], "按题目给的容量：24 × 0.75 = 18，元素个数超过 18 时容量翻倍（2024 春期中判对）。注意真实的 java.util.HashSet 会把容量取到 2 的幂：new HashSet<>(24, 0.75f) 实际容量 32，阈值 24，插入第 25 个元素时扩到 64。", "M24", "HashSet 初始容量 24、负载因子 0.75，容量在 ____[1] 时翻倍。", exam={"M24": "33"})
 fb(6, "hs-10", "In a HashSet, if the initial capacity = 10, and load factor = 0.75. The data structure will double its capacity at ____[1].",
-   ["7.5 (i.e. when the 8th element is added)"], "按题目给的容量：10 × 0.75 = 7.5，元素个数超过 7.5，即加入第 8 个元素时扩容。注意真实的 java.util.HashSet 会把容量取到 2 的幂：new HashSet<>(10, 0.75f) 实际容量 16，阈值 (int)(16 × 0.75) = 12，插入第 13 个元素时从 16 扩到 32。", "F25",
+   ["7.5"], "按题目给的容量：10 × 0.75 = 7.5，元素个数超过 7.5，即加入第 8 个元素时扩容。注意真实的 java.util.HashSet 会把容量取到 2 的幂：new HashSet<>(10, 0.75f) 实际容量 16，阈值 (int)(16 × 0.75) = 12，插入第 13 个元素时从 16 扩到 32。", "F25",
    "HashSet 初始容量 10、负载因子 0.75，容量在 ____[1] 时翻倍。", exam={"F25": "29"})
-fb(6, "set-noequal", "Complete the statement: no two elements e1 and e2 can be in a ____[1] such that e1.equals(e2) is true.", ["Set (HashSet)"],
+fb(6, "set-noequal", "Complete the statement: no two elements e1 and e2 can be in a ____[1] such that e1.equals(e2) is true.", ["Set"],
    "这正是 Set 不含重复元素的定义。", "A B", "补全：在 ____[1] 中不能同时存在 e1.equals(e2) 为 true 的两个元素 e1 和 e2。")
 fb(6, "hs-16", "In the HashSet constructor, the value 16 is known as ____[1].", ["initial capacity"], "HashSet() 默认初始容量 16、负载因子 0.75。",
    "A B", "HashSet 构造器中的值 16 称为 ____[1]。")
 fb(6, "map-get", "To get an object from a map, use ____[1].", ["map.get(key)"], "按键取值；put(key, value) 插入。", "A B", "要从 map 中取得一个对象，使用 ____[1]。")
 fb(6, "keyset", "Given the following program snippet\n    Map<Integer, String> map = new HashMap<>();\n    map.add(1, \"Jane\");\n    map.add(2, \"John\");\n    map.add(3, \"Eve\");\n    map.add(4, \"Jane\");\nThe keySet method call on the map is ____[1].",
-   ["map.keySet() — returns the set of keys [1, 2, 3, 4]"], "注意 Map 没有 add 方法，应为 put。keySet() 返回所有键组成的 Set。", "A B",
+   ["map.keySet()"], "注意 Map 没有 add 方法，应为 put。keySet() 返回所有键组成的 Set。", "A B",
    "给定程序（向 map 放入 1 Jane、2 John、3 Eve、4 Jane），对 map 调用 keySet 方法是 ____[1]。")
 fb(6, "map-iter", "For the same map, the iterator method call on the map is ____[1].",
-   ["map.keySet().iterator() (or map.entrySet().iterator())"], "Map 本身没有 iterator()，要先取 keySet() 或 entrySet() 视图。", "A B",
+   ["map.keySet().iterator()"], "Map 本身没有 iterator()，要先取 keySet() 或 entrySet() 视图。", "A B",
    "对同一个 map，调用 iterator 方法的写法是 ____[1]。")
 fb(6, "hasnext", "The hasNext() and next() on the iterator object is ____[1].",
-   ["hasNext() checks whether there are more elements; next() returns the next element and advances the iterator"],
+   ["to check for another element with hasNext() and retrieve it with next()"],
    "典型写法：while (it.hasNext()) System.out.println(it.next());", "A B", "迭代器对象上的 hasNext() 和 next() 的作用是 ____[1]。")
 
 # =====================================================================  L7 链表实现
@@ -336,7 +336,7 @@ mc(7, "ll-node", "The node of a single linked list contains ______", ["Head and 
 fb(7, "ll-front", "The time complexity for inserting at the beginning a LinkedList is ____[1].", ["O(1)"],
    "只需新建节点并修改 head 指针，与表长无关。", "F25", "在 LinkedList 开头插入的时间复杂度是 ____[1]。", exam={"F25": "26"})
 fb(7, "list-del-mid", "A deletion of an element from the middle of a list will shift ____[1].",
-   ["the elements after it one position towards the head of the list, filling the gap (size decreases by 1, order is kept)"],
+   ["the subsequent elements one position toward the head"],
    "对数组实现的表（ArrayList / 课上的 MyArrayList），删除中间元素后，后面的元素依次向表头方向移动一位，size 减 1，时间 O(n)。如果是链表（LinkedList），只需修改前驱节点的 next 指针，不需要移动元素。", "A B M24 F25",
    "从列表中间删除一个元素会使 ____[1]。", exam={"M24": "31", "F25": "27"},
    etext="A delete operation on an element from the middle of a list does what?\n____[1]")
@@ -375,9 +375,9 @@ mc(8, "parent-1", "If the leftChild and rightChild of a node is calculated by 2i
 mc(8, "heap-del-mc", "In a heap, if a node is deleted, the ______ replaces the deleted node", ["root node", "leftChild", "last node", "rightChild"], "C",
    "用最后一个节点替换，再 down-heap bubbling。", ["不对。", "不对。", "应选。", "不对。"], "B",
    "在堆中删除一个节点后，由 ______ 替换被删节点。", ["根节点", "左孩子", "最后一个节点", "右孩子"])
-fb(8, "heap-del", "A node that is deleted from a heap is replaced by ____[1].", ["the last node (then down-heap bubbling)"],
+fb(8, "heap-del", "A node that is deleted from a heap is replaced by ____[1].", ["the last node"],
    "保持完全二叉树形状，再下沉恢复堆序。", "A B", "从堆中删除的节点由 ____[1] 替换。")
-fb(8, "heap-props", "A heap satisfies two important properties namely, ____[1] and ____[2].", ["relational property (heap-order)", "structural property (complete binary tree)"],
+fb(8, "heap-props", "A heap satisfies two important properties namely, ____[1] and ____[2].", ["relational property", "structural property"],
    "关系性质规定父子键的大小关系；结构性质要求是完全二叉树。", "A B", "堆满足两个重要性质：____[1] 和 ____[2]。")
 fb(8, "heap-shape", "____[1] property defines the shape of a heap.", ["Structural"], "结构性质（完全二叉树）决定堆的形状。", "A B", "____[1] 性质定义了堆的形状。")
 fb(8, "heap-desc", "A heap is best described as ____[1].", ["a binary tree T that stores entries at its positions and satisfies the relational and structural properties"],
@@ -454,11 +454,11 @@ tf(10, "n1-linear", "A search key that is located in index N-1 in a list is fast
    "前提是列表有序（二分查找要求有序）：位于最后的元素，线性查找要比较 N 次，二分查找约 log₂N 次，所以说法错误。", "A B", "位于下标 N-1 的键用线性查找比二分查找更快。")
 tf(10, "n1-binary", "A search key that is located in index N-1 in a list is faster to retrieve using the binary search than the linear search algorithm.", "T",
    "前提是列表有序（二分查找要求有序）：二分查找约 log₂N 次比较，远少于线性查找的 N 次。", "A B", "位于下标 N-1 的键用二分查找比线性查找更快。")
-fb(10, "loglinear", "The O(n log n) time complexity is known as ____[1].", ["log-linear (linearithmic) time complexity"],
+fb(10, "loglinear", "The O(n log n) time complexity is known as ____[1].", ["linearithmic time complexity"],
    "归并排序、快速排序（平均）都是 O(n log n)。", "A B", "O(n log n) 时间复杂度称为 ____[1]。")
-fb(10, "exp-hanoi", "The time complexity O(2ⁿ) is applicable to ____[1] problem.", ["Towers of Hanoi / recursive Fibonacci (exponential time)"],
+fb(10, "exp-hanoi", "The time complexity O(2ⁿ) is applicable to ____[1] problem.", ["the Tower of Hanoi"],
    "O(2ⁿ) 是指数时间，例如汉诺塔（移动 2ⁿ − 1 次，Lecture 1），以及 Lecture 10 举的递归求 Fibonacci。", "B", "时间复杂度 O(2ⁿ) 适用于 ____[1] 问题。")
-fb(10, "exp-sort", "The time complexity O(2ⁿ) is applicable to ____[1] sort.", ["no common sorting algorithm (O(2ⁿ) is exponential, e.g. Towers of Hanoi)"],
+fb(10, "exp-sort", "The time complexity O(2ⁿ) is applicable to ____[1] sort.", ["no common"],
    "题库A第 2 页与题库B第 21 页问的是 “… sort”。常见排序的最坏时间通常是 O(n²) 或 O(n log n)，本题的指数式不是这类排序的紧确数量级。", "A B", "时间复杂度 O(2ⁿ) 适用于 ____[1] 排序。")
 fb(10, "hamilton", "A Hamiltonian cycle is a cycle that visits each ____[1] in the graph exactly once and returns to the ____[2].",
    ["vertex", "starting vertex"], "哈密顿回路经过每个顶点恰好一次并回到起点。", "A B", "哈密顿回路是经过图中每个 ____[1] 恰好一次并回到 ____[2] 的回路。")
@@ -467,9 +467,9 @@ fb(10, "log2", "Given that i) n = 16, ii) n = 32, iii) n = 256; the time complex
 fb(10, "8n100", "The time complexity of the expression f(n) = 8n + 100 is ____[1].", ["O(n)"], "忽略常数系数和低阶项。", "A B", "f(n) = 8n + 100 的时间复杂度是 ____[1]。")
 fb(10, "nested", "The time complexity of following nested loops is ____[1].\n    for(int i = 1; i < list.length; i++){\n        for(int i = 1; i < list.length; i++){\n        }\n    }",
    ["O(n²)"], "两层各约 n 次。（原题内外层都写 i，实际会编译错误，按两层 n 次理解）", "A B", "下面嵌套循环的时间复杂度是 ____[1]。")
-fb(10, "sum-20000", "The sum of the first twenty thousand numbers is ____[1].", ["20000 × 20001 / 2 = 200,010,000"],
-   "公式 1 + 2 + … + n = n(n+1)/2。", "A B", "前两万个正整数之和是 ____[1]。")
-fb(10, "sum-9000", "The sum of the first nine thousand numbers is ____[1].", ["9000 × 9001 / 2 = 40,504,500"], "公式 n(n+1)/2。", "B", "前九千个正整数之和是 ____[1]。")
+fb(10, "sum-20000", "The sum of the first twenty thousand numbers is ____[1].", ["200,010,000"],
+   "用 n(n+1)/2 求和。20,000 × 20,001 / 2 = 200,010,000。", "A B", "前两万个正整数之和是 ____[1]。")
+fb(10, "sum-9000", "The sum of the first nine thousand numbers is ____[1].", ["40,504,500"], "用 n(n+1)/2 求和。9,000 × 9,001 / 2 = 40,504,500。", "B", "前九千个正整数之和是 ____[1]。")
 es(10, "sum-java", "State the formula, then write a Java algorithm to compute (the sum of) the first five thousand numbers.", "", "A B",
    "写出公式，再用 Java 写一个计算前五千个数之和的算法。")
 es(10, "tc-linear", "Given the following code snippet,\n    for (int i = 0; i < n; i++) {\n        k = k + 7;\n    }\nShow in a step-by-step proof that the time complexity is linear.", "", "A B",
@@ -519,10 +519,10 @@ mc(13, "bst-prop-formal", "In logic formula, the property of the BST is ______",
    "按课上的约定，左子树的所有键都小于父节点，右子树的所有键都大于或等于父节点。",
    ["应选。左 < 父 ≤ 右。", "两个不等式方向都反了。", "左孩子必须小于父节点。", "父节点应小于或等于右孩子。"],
    "B", "下列哪个逻辑式表示 BST 的性质？", _bst_formulas, note="题库B，第 3 页，第 8 题。")
-fb(13, "bst-rule", "The property (rule) of a binary search tree is stated as ____[1].", ["for any node: leftChild < parent ≤ rightChild"],
+fb(13, "bst-rule", "The property (rule) of a binary search tree is stated as ____[1].", ["left-subtree keys < the node’s key ≤ right-subtree keys"],
    "左子树所有元素小于它，右子树所有元素大于等于它。", "A B", "二叉搜索树的性质（规则）是 ____[1]。")
 fb(13, "bst-replace", "A node that is deleted from a binary search tree is replaced by ____[1].",
-   ["the rightmost (largest) node of its left subtree; if it has no left child, its parent is linked to its right child"],
+   ["the largest node in its left subtree, or its right child if there is no left subtree"],
    "Lecture 13 的做法：Case 1 无左孩子 → 父节点直接连右孩子；Case 2 有左孩子 → 用左子树最右节点替换。", "A B", "从 BST 中删除的节点由 ____[1] 替换。")
 fb(13, "bf-formula", "In an AVL tree, the balance factor formula is given as ____[1].", ["height(rightSubtree) − height(leftSubtree)"],
    "课上主写法 bf = h(right) − h(left)；讲义也提到可以用 left − right。", "A B", "AVL 树中平衡因子的公式是 ____[1]。")
