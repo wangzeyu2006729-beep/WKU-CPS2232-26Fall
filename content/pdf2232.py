@@ -148,10 +148,10 @@ def paper_doc(answers):
                 secs.append(f'<h3 class="sec">{x(starts.pop(first))}</h3>')
             secs.append(q_block(no, q, answers, label=False, exam=True))
         parts.append(f'<section class="part" id="{e}"><h1>CPS 2232 – {x(meta["title"])}</h1><div class="ptsub">{x(meta["note"])}</div>{"".join(secs)}</section>')
-    notes = ("<p>两套真题按原卷顺序与题号整理（照片识别）。2025 秋第 13、20 题原卷重复，均保留。24 春期中第 36–38 题、25 秋第 31–33 题为同一组小题。</p>"
+    notes = ("<p>三套真题按原卷顺序与题号整理（照片识别）。2025 秋第 13、20 题原卷重复，均保留。24 春期中第 36–38 题、25 秋第 31–33 题为同一组小题。</p>"
              + ("<p>蓝色粗体为答案；“解析”为独立整理的讲解，依据老师讲义（Lecture 1–14）与试卷批改。计算题均经程序复核。</p>" if answers else "<p>答案见配套的《真题 · 答案》PDF。</p>"))
     title = "真题 · 答案 Past Exams – Answers" if answers else "真题 · 题目 Past Exams – Questions"
-    return cover("CPS2232 / PAST EXAMS", title, "2023/24 Spring Mid-Term · 2025 Fall Exam", toc, notes) + "".join(parts)
+    return cover("CPS2232 / PAST EXAMS", title, " · ".join(meta["title"] for meta in EXAMS.values()), toc, notes) + "".join(parts)
 
 
 def bank_doc(answers):

@@ -1,5 +1,7 @@
 """CPS2232 question data: every distinct question once, tagged with lecture, sources and exam numbers."""
 
+from final_2026 import add_final_2026
+
 LECTURES = [
     ("L1 递归", "Recursion (Ch18)"),
     ("L2 类、对象与引用", "Objects, Classes & References"),
@@ -21,6 +23,7 @@ SOURCES = {
     "B": "题库B · 2025.12.8 DSA Bank.pdf",
     "M24": "2023/24 春季期中真题",
     "F25": "2025 秋季考试真题",
+    "F26": "2026 秋季期末真题",
     "K": "课堂/会考提示",
     "AS1": "作业1 · AS CPS2232 DSA_Unit1-4",
 }
@@ -33,6 +36,11 @@ EXAMS = {
                 note="4 张试卷照片（第 2–4 页及第 1 页下半），卷面无答案。Part A 判断、B 选择、C 填空各 10 题，D 解答 4 题。",
                 parts=[(1, "Part A: True or False (10 questions: 100 points, 10pt each)"), (11, "Part B: Multiple Choice (10 questions: 100 points, 10pt each)"),
                        (21, "Part C: Short answers/Fill-in the gap (10 questions: 100 points: 10pts each)"), (31, "Part D: Essay (4 questions: 100 points: 25pts each)")]),
+    "F26": dict(title="2026 Fall Final Exam", short="26秋期末",
+                note="按所提供的第 1–5 页照片转录，涵盖可见的原卷第 1–47 题。",
+                parts=[(1, "Part A: True or False (75 points: 15 quizzes, 5 pts each)"),
+                       (16, "Part B: Multiple Choice (150 points: 30 quizzes, 5 pts each)"),
+                       (46, "Part C: Essay (30 points: 2 quizzes)")]),
 }
 Q = []
 TF_ZH =["正确（True）", "错误（False）"]
@@ -625,3 +633,6 @@ es(6, "hash-class20", "Hashing (using the modulo operator): a hash table of size
 es(11, "qs-last", "With the partition technique of the quick sort, sort the following list of numbers using the last element of every sub-list as pivot:\n    10, 80, 30, 90, 40, 50, 70",
    "", "K", "用快速排序的划分（partition）方法，每次取子表最后一个元素为 pivot，对列表 10, 80, 30, 90, 40, 50, 70 排序。",
    note="课堂例题：2024-05-09 会考照片（Partition around 70 / 80）；会考提示：Lecture 11 的 quick sort 会考。")
+
+
+FINAL_2026_CONCEPT_ANSWERS = add_final_2026(tf, mc, es)

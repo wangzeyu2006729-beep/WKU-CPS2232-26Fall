@@ -7,7 +7,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 sys.path[:0] = [str(ROOT), str(ROOT / "content")]
-from content import LECTURES, SOURCES, EXAMS  # noqa: E402
+from content import LECTURES, SOURCES, EXAMS, FINAL_2026_CONCEPT_ANSWERS  # noqa: E402
 from dataset import QS, PAPERS, TYPE_ZH, IDS, IDS_BY_KEY  # noqa: E402
 from practice_ui import prepare_ui, source_hash  # noqa: E402
 
@@ -29,7 +29,8 @@ def option_notes(q):
 def concept_answers():
     cards = json.loads((ROOT / "content" / "concept_answers.json").read_text())
     valid_keys = {q["key"] for q in QS}
-    answers = {}
+    answers = FINAL_2026_CONCEPT_ANSWERS.copy()
+    assert set(answers) <= valid_keys
     for card in cards:
         assert card["zh"].strip() and card["en"].strip(), card["questions"]
         for key in card["questions"]:

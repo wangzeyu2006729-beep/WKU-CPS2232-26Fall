@@ -8,8 +8,8 @@ Course metadata supplied by the repository owner:
 - Fall 2026 (26Fall)
 
 The questions were transcribed from two question-bank PDFs (`Stud_Bank.pdf` and
-`2025.12.8 stud bank DSA Bank.pdf`) and photographs of two past exam papers
-(2023/24 Spring Mid-Term and 2025 Fall) supplied by the repository owner.
+`2025.12.8 stud bank DSA Bank.pdf`) and photographs of three past exam papers
+(2023/24 Spring Mid-Term, 2025 Fall, and the 2026 Fall Final) supplied by the repository owner.
 The owner also supplied the classroom and Assignment 1 sources. Figures in
 `content/img/` come from these materials. The questions and figures remain the
 materials of their respective authors and rights holders. The application's MIT

@@ -4,7 +4,7 @@
 
 [Practice online](https://wangzeyu2006729-beep.github.io/WKU-CPS2232-26Fall/) · Other courses: [MATH3700](https://wangzeyu2006729-beep.github.io/WKU-MATH3700-26Fall/) · [CPS2390](https://wangzeyu2006729-beep.github.io/WKU-CPS2390-26Fall/)
 
-204 de-duplicated questions from two question banks, two past exam papers, Assignment 1 and classroom revision hints, grouped by Lecture 1–14: 46 true/false, 46 multiple choice, 63 fill-in-the-blank and 49 essay questions, each with an answer, a Chinese explanation and its source. This is one of the repository owner's Fall 2026 courses at WKU. All three course sites use a compact dark interface and independent browser progress.
+251 de-duplicated questions from two question banks, three past exam papers, Assignment 1 and classroom revision hints, grouped by Lecture 1–14: 61 true/false, 76 multiple choice, 63 fill-in-the-blank and 51 essay questions, each with an answer, a Chinese explanation and its source. This is one of the repository owner's Fall 2026 courses at WKU. All three course sites use a compact dark interface and independent browser progress.
 
 ## Course information
 
@@ -23,10 +23,11 @@ The **试卷** menu selects one source:
 
 | Source | Questions | Order |
 |---|---:|---|
-| 全部来源 | 204 | Lecture order |
+| 全部来源 | 251 | Lecture order |
 | 题库（A+B） | 176 | Lecture order |
 | 2023/24 Spring Mid-Term | 37 (original Q1–39) | Original paper numbering |
 | 2025 Fall Exam | 30 (original Q1–34) | Original paper numbering |
+| 2026 Fall Final Exam | 47 (original Q1–47) | Original paper numbering |
 
 It combines with the question-type tabs, the lecture menu, random practice, incorrect-answer review and bookmarks. When a past paper is selected, each question also shows its original number, for example `24春期中 第 18 题`. Grouped sub-questions (24 春 Q36–38, 25 秋 Q31–33) are one essay; 25 秋 Q13 and Q20 are the same question on the paper and appear once.
 
@@ -34,21 +35,21 @@ It combines with the question-type tabs, the lecture menu, random practice, inco
 
 | Lecture | Topic | TF | MC | Fill | Essay | Total |
 |---|---|---:|---:|---:|---:|---:|
-| 1 | Recursion | 1 | | | 4 | 5 |
-| 2 | Objects, classes & references | 3 | | 8 | 2 | 13 |
-| 3 | Generics | 3 | 3 | 3 | 2 | 11 |
-| 4 | ADTs, interfaces, lambda & lists | 10 | | 3 | 2 | 15 |
-| 5 | Stacks & queues | | 2 | 7 | | 9 |
-| 6 | Sets, maps & hash tables | 18 | 12 | 11 | 1 | 42 |
-| 7 | List implementation | | 1 | 2 | 1 | 4 |
+| 1 | Recursion | 1 | 3 |  | 4 | 8 |
+| 2 | Objects, classes & references | 3 | 5 | 8 | 2 | 18 |
+| 3 | Generics | 3 | 8 | 3 | 2 | 16 |
+| 4 | ADTs, interfaces, lambda & lists | 13 | 4 | 3 | 2 | 22 |
+| 5 | Stacks & queues | 4 | 7 | 7 | 2 | 20 |
+| 6 | Sets, maps & hash tables | 25 | 17 | 11 | 1 | 54 |
+| 7 | List implementation |  | 1 | 2 | 1 | 4 |
 | 8 | Heaps & priority queues | 3 | 6 | 7 | 1 | 17 |
-| 9 | Hashing | | 8 | 5 | 7 | 20 |
-| 10 | Analysis of algorithms | 4 | | 9 | 4 | 17 |
-| 11 | Sorting | | | 1 | 10 | 11 |
-| 12 | Dynamic programming | | | | | 0 |
+| 9 | Hashing | 1 | 10 | 5 | 7 | 23 |
+| 10 | Analysis of algorithms | 4 | 1 | 9 | 4 | 18 |
+| 11 | Sorting |  |  | 1 | 10 | 11 |
+| 12 | Dynamic programming |  |  |  |  | 0 |
 | 13 | BST & AVL trees | 2 | 4 | 6 | 9 | 21 |
 | 14 | Red-black trees | 2 | 10 | 1 | 6 | 19 |
-| **Total** | | **46** | **46** | **63** | **49** | **204** |
+| **Total** | | **61** | **76** | **63** | **51** | **251** |
 
 Lecture 12 has no matching question in the supplied banks or papers.
 
@@ -68,6 +69,7 @@ Lecture 12 has no matching question in the supplied banks or papers.
 | 题库B | `2025.12.8 stud bank DSA Bank.pdf`, 24 pages, no answers; extends 题库A |
 | 24春期中 | 2023/24 Spring Mid-Term Exam, 7 photos with the instructor's marking |
 | 25秋考试 | 2025 Fall exam, 4 photos, no answers |
+| 26秋期末 | 2026 Fall final exam, supplied photos of pages 1–5, covering Q1–47 |
 | 课堂 | Classroom photos and revision hints (会考): String hashCode, the N = 20 modulo hash table, quick sort with first- and last-element pivots, the queue size formula |
 | 作业1 | `AS CPS2232 DSA_Unit1-4`, Assignment 1 (Units 1–4); the original DOCX supplies the diagram for Q4 |
 

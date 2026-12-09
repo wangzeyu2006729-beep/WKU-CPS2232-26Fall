@@ -8,6 +8,36 @@
    ],
    "source_sha256": "1a0a84e6d247d91f40e236f1002f3912e411376f2d1736ca2d09fed1dee1352b"
   },
+  "L1-MC01": {
+   "text": "递归方法需要什么才能停止递归调用？",
+   "options": [
+    "一个构造方法",
+    "一个基本情形",
+    "一个循环计数器",
+    "一个静态字段"
+   ],
+   "source_sha256": "ce9a63ace214023e726d01d7b987ec11baa030d727e9029bd3f25dc46a494419"
+  },
+  "L1-MC02": {
+   "text": "递归方法通常怎样继续求解？",
+   "options": [
+    "用相同的方法求解规模更小的同类问题",
+    "使用相同数据重复调用",
+    "用构造方法替换所有方法调用",
+    "跳过基本情形"
+   ],
+   "source_sha256": "2164863d75cf5b50ca05275b956e52e4d0f18faa0c69a77f1a4f1e436fc2fd0a"
+  },
+  "L1-MC03": {
+   "text": "基本情形在递归中的主要作用是什么？",
+   "options": [
+    "让方法再次调用自己",
+    "终止递归过程",
+    "对递归调用排序",
+    "把结果存入队列"
+   ],
+   "source_sha256": "204262065e61af665c9c1fbec4680e2cc40af9420e861645e9e26fa2e42bc1c1"
+  },
   "L1-ES01": {
    "text": "说明递归方法调用和迭代循环哪个更高效，并解释原因。",
    "options": [],
@@ -51,6 +81,56 @@
     "错误（False）"
    ],
    "source_sha256": "f2dd1a9e19a6206265d548c0ed5e2b49c5e0ba75d953cf9ae0c8a849a8b999f3"
+  },
+  "L2-MC01": {
+   "text": "如果一个方法接收 int 实参，Java 会传给形参什么？",
+   "options": [
+    "值的副本",
+    "原变量本身",
+    "对对象地址的引用",
+    "方法的副本"
+   ],
+   "source_sha256": "f2ee0c5fa6d741bf2431b7e36e0cca86bab6350d612ede40002c8f972a23c092"
+  },
+  "L2-MC02": {
+   "text": "在面向对象编程中，类提供什么？",
+   "options": [
+    "定义该类型对象的字段和方法",
+    "每个变量的内存地址",
+    "一个默认已排序的值列表",
+    "一条防止方法被调用的规则"
+   ],
+   "source_sha256": "5e23bbf1f1833b4b23247f7fd3f8c0b192767b09438f3f537ae4e503feb3b969"
+  },
+  "L2-MC03": {
+   "text": "实例方法中的 this 关键字指向什么？",
+   "options": [
+    "当前对象",
+    "父类构造方法",
+    "方法的返回值",
+    "当前包"
+   ],
+   "source_sha256": "54faf629af7a7584be56b6c698c90bb2ac310ce9378766dbd4b9a062046bde26"
+  },
+  "L2-MC04": {
+   "text": "子类使用父类构造方法时，下列哪项正确？",
+   "options": [
+    "自动继承为子类的构造方法",
+    "可以显式或隐式调用",
+    "只能在子类所有方法执行完后运行",
+    "不能从子类调用"
+   ],
+   "source_sha256": "1caaabd42530c2d685b8c651158dab28e0934ea7884df48288ee9b374f813805"
+  },
+  "L2-MC05": {
+   "text": "类类型变量保存什么信息？",
+   "options": [
+    "复制到变量中的完整对象内容",
+    "指向对象的引用",
+    "只有对象的第一个字段",
+    "对象的方法列表"
+   ],
+   "source_sha256": "de20edcd77205d8299e6240953c06326cb1ca8ed760fd15f5320572f1aaacb61"
   },
   "L2-FB01": {
    "text": "给定语句 Progression arithmeticProgress = new Progression(); new 关键字的作用是 ____[1]。",
@@ -155,6 +235,56 @@
     "< Object extends E >"
    ],
    "source_sha256": "baa1e09d59ef5e0f29e3de32a8a39bdb8df12c4146f8fe1e4fe946bb77eaa019"
+  },
+  "L3-MC04": {
+   "text": "以下哪个类型可以作为 Java 泛型实参？",
+   "options": [
+    "char",
+    "double",
+    "Integer",
+    "int"
+   ],
+   "source_sha256": "cc6be0598c13e8e95502a8b383e463d2b471534269913de2c6c2ada732d16f94"
+  },
+  "L3-MC05": {
+   "text": "ArrayList<String> 中的类型实参表示什么？",
+   "options": [
+    "列表的容量",
+    "该列表用于保存的元素类型",
+    "列表的起始下标",
+    "add() 的返回类型"
+   ],
+   "source_sha256": "d9fd9d015a70ee8b9006b72c7c6f7e413833becc3c72161d1a350ea553a46d0d"
+  },
+  "L3-MC06": {
+   "text": "使用泛型的一项优点是什么？",
+   "options": [
+    "允许直接用基本类型作为类型实参",
+    "帮助在编译时发现类型错误",
+    "无需再声明变量",
+    "强制所有对象使用同一个类"
+   ],
+   "source_sha256": "70337815e7b4e8115d3c702428b1d8d538df7d8a0068b88cfff2206624208aaf"
+  },
+  "L3-MC07": {
+   "text": "Java 中的原始类型（raw type）是什么？",
+   "options": [
+    "使用时省略具体类型实参的泛型类型",
+    "只能保存基本类型数值的类型",
+    "没有构造方法的类型",
+    "无法实例化的类型"
+   ],
+   "source_sha256": "fe49bc7b765d79a9aa20c755a639311f0ff877bcaf4ae63827e73f2010180444"
+  },
+  "L3-MC08": {
+   "text": "泛型方法的类型参数声明在哪里？",
+   "options": [
+    "在方法头中，位于返回类型之前",
+    "位于方法的右花括号之后",
+    "只在方法体内",
+    "始终位于类名之后"
+   ],
+   "source_sha256": "ac87c9c3dff83043b136470909c73c97ca97c4926029ccb6d2c79f0d6357c47d"
   },
   "L3-FB01": {
    "text": "包装类是 ____[1] 类型。",
@@ -261,6 +391,70 @@
    ],
    "source_sha256": "f3b6dc42cfff1102d825bab8681a0f0eb89f394a565cfee017d16362c6d73dac"
   },
+  "L4-TF11": {
+   "text": "接口可以规定抽象数据类型（ADT）的操作方法签名。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "6a0477a2a77e7de8a34c8677b5ebc312ab0c814d1a2f7a271baab723a823aed2"
+  },
+  "L4-TF12": {
+   "text": "Java 的 List 可以包含重复元素。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "d8f3ac9a6a2bef92dea358a97889a620bb5521fb323ee9977f5c7acf0589d550"
+  },
+  "L4-TF13": {
+   "text": "ListIterator 支持双向遍历。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "8444a4c08b5282792ecca0b34cb79379ba1d0e9f2ac0d8b3d3399e36c690ddcf"
+  },
+  "L4-MC01": {
+   "text": "下列关于 List 的说法哪项正确？",
+   "options": [
+    "不允许重复元素",
+    "按顺序保存元素，并允许指定位置",
+    "始终按大小排序",
+    "只能在开头插入"
+   ],
+   "source_sha256": "d350673bca8338698c453db7758c3f18d9ff1317006d11f8c97ac808a1f0fd94"
+  },
+  "L4-MC02": {
+   "text": "哪种说法最准确地描述了抽象数据类型？",
+   "options": [
+    "对数据值及其可用操作的规范",
+    "字节在内存中的一种特定排列",
+    "一个没有参数的 Java 方法",
+    "一个不可修改的集合"
+   ],
+   "source_sha256": "8765b9b5bdda1d711ce5013ef1f187452aec5247d76474101fe97325f6b1eacc"
+  },
+  "L4-MC03": {
+   "text": "ListIterator 支持什么操作？",
+   "options": [
+    "沿两个方向遍历列表",
+    "防止重复值",
+    "自动排序对象",
+    "将列表转换为 Map"
+   ],
+   "source_sha256": "30703e6f820fa18a2ecd8437d0193d9210c3e89e03eda35cda33f85dd4a93369"
+  },
+  "L4-MC04": {
+   "text": "用接口设计 ADT 时，接口通常规定什么？",
+   "options": [
+    "操作名称和方法签名",
+    "每种实现的私有内存布局",
+    "每个程序的确切输入数据",
+    "对象在内存中的存储顺序"
+   ],
+   "source_sha256": "c00da5b48e630de6b09d20b6d8447eb0ffc7d1ccdf83d30a94e232761c40fa13"
+  },
   "L4-FB01": {
    "text": "接口中声明的方法只是方法头，因为 ____[1]。",
    "options": [],
@@ -286,6 +480,38 @@
    "options": [],
    "source_sha256": "d47f8abd6741ab2a83ea82e02e5ebc77ebdaea3b660f82d522b2429419b1aeef"
   },
+  "L5-TF01": {
+   "text": "栈遵循先进先出规则。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "73aeaaa3a3dab4dcbd442d729c78535b1c6deb2f267dee13986163a8c35d70ea"
+  },
+  "L5-TF02": {
+   "text": "在栈中，pop() 移除并返回栈顶元素。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "c12285bcc42fc926edc801161c85085ec616d0b5048768f8e4e314cfdda5fea2"
+  },
+  "L5-TF03": {
+   "text": "普通队列从队尾添加元素，从队头移除元素。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "8f0273f5089adf041ca87de783ab18f87b7c186236639110f43065028bdec08f"
+  },
+  "L5-TF04": {
+   "text": "用数组实现栈时，通常用 t = -1 表示空栈。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "e1f6cc24f8124d5c786220794eecfb63cbd98884f09e2184230f32b332de07f4"
+  },
   "L5-MC01": {
    "text": "按约定，下列哪一个是队列 ADT 的方法？",
    "options": [
@@ -305,6 +531,56 @@
     "add( )"
    ],
    "source_sha256": "9620ed1d9b6a2d4d4d1c32461e1ba623264815c530ff2e5e88f56511dd21941c"
+  },
+  "L5-MC03": {
+   "text": "对非空栈调用 pop() 会怎样？",
+   "options": [
+    "返回栈底元素",
+    "移除并返回栈顶元素",
+    "在栈顶加入新元素",
+    "将栈排序"
+   ],
+   "source_sha256": "d441bb57884ad49607bd7c567a02543e6b4bd9a3f1f5425ff390670fab98fa14"
+  },
+  "L5-MC04": {
+   "text": "队列使用什么顺序规则？",
+   "options": [
+    "后进先出",
+    "先进先出",
+    "值最大的先出",
+    "最近访问的先出"
+   ],
+   "source_sha256": "ca8be2c50b4f391b91a33e62a38843dc88b81c344c9d566b028a8ccee568605e"
+  },
+  "L5-MC05": {
+   "text": "在数组实现的栈中，t = -1 通常表示什么？",
+   "options": [
+    "栈已满",
+    "栈内有一个元素",
+    "栈为空",
+    "栈顶元素位于下标 -1"
+   ],
+   "source_sha256": "2714484f9f7bd953bd699ad1a4c6117ddde8a8ae452d0568756fe700efd07d95"
+  },
+  "L5-MC06": {
+   "text": "普通队列通常在哪一端添加和移除元素？",
+   "options": [
+    "队头添加，队尾移除",
+    "队尾添加，队头移除",
+    "都在队头",
+    "都在队尾"
+   ],
+   "source_sha256": "dbd8b1ab7096460133e8ca0c0e4ebc1c7ff808ff03da8f09f8a04d6c31d2a4f2"
+  },
+  "L5-MC07": {
+   "text": "哪种顺序规则描述了栈？",
+   "options": [
+    "先进先出",
+    "后进先出",
+    "排序顺序",
+    "插入顺序"
+   ],
+   "source_sha256": "12cfe665071e9f73227dbe7e440379174651d0d8e4164a3593aa5ab43339b6a8"
   },
   "L5-FB01": {
    "text": "栈操作的原则是 ____[1]。",
@@ -340,6 +616,16 @@
    "text": "依次 push 1、2、3 后执行 pop 并打印，输出是 ____[1]。",
    "options": [],
    "source_sha256": "c1a8ec152c25b4e7df93f79e91da53fdbf1e87a575e108c6279b25009b0b669d"
+  },
+  "L5-ES01": {
+   "text": "解释队列使用的 FIFO 规则。",
+   "options": [],
+   "source_sha256": "00200cf0d8317a246d6336033b7dc86b7b91fc943330a16dc571104f7704f244"
+  },
+  "L5-ES02": {
+   "text": "依次将 A、B、C、D 和 E 入队，再执行一次出队。写出队列内容和移除顺序。",
+   "options": [],
+   "source_sha256": "26e18a3745edee2cba47eb0ac7bd866f59693e51eb2713c23a90d4b8fc5c5091"
   },
   "L6-TF01": {
    "text": "HashMap 是有序的数据结构。",
@@ -485,6 +771,62 @@
    ],
    "source_sha256": "e56c4f35b27ff36385b82ef20432eb3333cdad5ef33f49728e0e6ea3a721a4a2"
   },
+  "L6-TF19": {
+   "text": "集合允许重复元素。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "f7325c9defffb8a9922d27dbf8fa3855c509b4f1e38618493d76537afae93d45"
+  },
+  "L6-TF20": {
+   "text": "LinkedHashSet 保持元素的插入顺序。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "9a435711d86ad59710e47fe1201a8066bb222869f497729565b10658591507f1"
+  },
+  "L6-TF21": {
+   "text": "TreeSet 按排序顺序存储元素。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "7153e579b0d7ee559f9cce13067064e6410a70a057071c40fc6a41a02177ef64"
+  },
+  "L6-TF22": {
+   "text": "Map 将条目存为键值对。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "171e1a0c0a92cee3d22e7e3faf5e31006a73a57ac3e00a5d9b2d4fc54fc13f9b"
+  },
+  "L6-TF23": {
+   "text": "Map 可以让同一个键同时对应两个不同的值。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "5da6fedee7462c1abbeb9f83326c5ad1575b28dbbde804cf36b24ca6ad348996"
+  },
+  "L6-TF24": {
+   "text": "TreeMap 支持按排序顺序遍历键。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "95524673c64f45bbd205ed991ff10175946d41cb6193dbd867b26c211c0a9131"
+  },
+  "L6-TF25": {
+   "text": "HashSet 保证按元素插入顺序返回元素。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "5b134b7123f12e02c90fce191e33dc4989e724acd765a00ce68d1a3409ebe713"
+  },
   "L6-MC01": {
    "text": "下列哪一个用于创建有序的数据结构？",
    "options": [
@@ -604,6 +946,56 @@
     "[2, 3, 6]"
    ],
    "source_sha256": "91142fbda2bd22ed0691e9a1748e670ebaf324b202ac488bcc3f41089b86c71c"
+  },
+  "L6-MC13": {
+   "text": "哪一种集合会按添加顺序保存集合元素？",
+   "options": [
+    "TreeSet",
+    "HashSet",
+    "LinkedHashSet",
+    "SortedSet"
+   ],
+   "source_sha256": "cbefcd04daea3ebd17c8403b42aa4191acb791372dac6fcfd9c486dfe171c609"
+  },
+  "L6-MC14": {
+   "text": "对 Map 中已经存在的键调用 put 会发生什么？",
+   "options": [
+    "新增第二个使用同一键的条目",
+    "更新该键对应的值",
+    "清空整个 Map",
+    "将该键转换成集合"
+   ],
+   "source_sha256": "404d9461e46f4866ba104c1a3261048d4112714c3f213d859468fe31a220dd16"
+  },
+  "L6-MC15": {
+   "text": "哪个具体的 Map 类会按排序顺序保存键？",
+   "options": [
+    "HashMap",
+    "LinkedHashMap",
+    "TreeMap",
+    "MapEntry"
+   ],
+   "source_sha256": "3dbed57370e87474c6b0d023315e19083e9b3eb6622962c744f3c7e7edf7e764"
+  },
+  "L6-MC16": {
+   "text": "Set 对其元素提供什么保证？",
+   "options": [
+    "每个元素至少出现两次",
+    "不会包含重复元素",
+    "总是按排序顺序插入元素",
+    "每个元素必须有对应的键"
+   ],
+   "source_sha256": "85f489266633be62f13055e8afaa6f369ee8606a0761329a88692a9e6b11be5f"
+  },
+  "L6-MC17": {
+   "text": "在 Java 集合框架中，collection 是什么？",
+   "options": [
+    "保存一组对象的容器",
+    "将基本类型转换成对象的方法",
+    "存储单个内存地址的类",
+    "总会排序元素的操作"
+   ],
+   "source_sha256": "a0fd15e87ec9882255ea178531b79d3a80df5b81c3bfdcaa91103fed70a7b917"
   },
   "L6-FB01": {
    "text": "____[1] 和 ____[2] 用来决定数组何时动态翻倍。",
@@ -814,6 +1206,14 @@
    "options": [],
    "source_sha256": "b85124a88cac0a19c3af0407ec421ad1949e7b10ea9f54428f5ea29b516236ea"
   },
+  "L9-TF01": {
+   "text": "哈希函数把键映射到哈希表的下标。",
+   "options": [
+    "正确（True）",
+    "错误（False）"
+   ],
+   "source_sha256": "9bc2eca2301ad1f402ac4d516f908510a357bd982456d35b1384d616dcbe6991"
+  },
   "L9-MC01": {
    "text": "下列哪一个不是哈希技术？",
    "options": [
@@ -893,6 +1293,26 @@
     "(K + 1 * 7 – K % 7) % N"
    ],
    "source_sha256": "4b7d36dfbb083570bb16345348f2a4094b614c24e2ecdadf9adec5945c3ad668"
+  },
+  "L9-MC09": {
+   "text": "在哈希表中，如何用键确定条目的存放位置？",
+   "options": [
+    "用哈希函数将键转换为桶下标",
+    "按字母顺序对键排序",
+    "将键与表中每个值比较",
+    "将键存为条目的值"
+   ],
+   "source_sha256": "c212a72433313f5dac7e3a0d9e1f541fc15469911c7010e68d9af8c7d3b75b7e"
+  },
+  "L9-MC10": {
+   "text": "哈希函数起什么作用？",
+   "options": [
+    "把键映射为表的下标",
+    "按升序排列值",
+    "阻止对象被存储",
+    "把每个键变成重复的值"
+   ],
+   "source_sha256": "368457ddd571dc0c8bf8217f1c979225b8152f5f85e05dc5288775b0dfb1545d"
   },
   "L9-FB01": {
    "text": "四种哈希技术是 ____[1]、____[2]、____[3] 和 ____[4]。",
@@ -985,6 +1405,16 @@
     "错误（False）"
    ],
    "source_sha256": "388dd012f2d6b6ff1d0207624739038c37f667588b270787351befc31e928a50"
+  },
+  "L10-MC01": {
+   "text": "要正确应用二分查找，数组必须满足什么条件？",
+   "options": [
+    "必须按升序排列",
+    "只能包含互不相同的值",
+    "长度必须是奇数",
+    "只能包含整数"
+   ],
+   "source_sha256": "ac55245251bee523797e0b9bdf151a67d140b8639911248afab37adcc388db9f"
   },
   "L10-FB01": {
    "text": "O(n log n) 时间复杂度称为 ____[1]。",

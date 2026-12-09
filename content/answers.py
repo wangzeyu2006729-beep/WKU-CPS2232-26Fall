@@ -1,5 +1,6 @@
 """Reference-answer HTML for every essay question (shared by the website and the PDFs)."""
 import html
+from content import FINAL_2026_CONCEPT_ANSWERS
 from trees import T, svg, avl_insert, clone, RB
 
 x = html.escape
@@ -44,6 +45,26 @@ public void addFirst(E e) {
 }""") + "<p>只改指针，时间复杂度 O(1)。</p>"
 
 A["q-vs-pq"] = "<p><b>Queue</b>：FIFO，先进先出，元素按到达顺序出队。<br><b>Priority queue</b>：每个元素带优先级（key），出队的是优先级最高（或 key 最小/最大）的元素，与插入顺序无关，通常用堆实现，插入和删除都是 O(log n)。</p>"
+
+_fifo = FINAL_2026_CONCEPT_ANSWERS["f26-q46"]
+A["f26-q46"] = f'<p>{x(_fifo["zh"])}</p><p lang="en">{x(_fifo["en"])}</p>'
+A["f26-q47"] = table(
+    ["操作 · Operation", "队头到队尾 · Front to rear", "移除 · Removed"],
+    [
+        ["Initial", "[]", "—"],
+        ["enqueue(A)", "[A]", "—"],
+        ["enqueue(B)", "[A, B]", "—"],
+        ["enqueue(C)", "[A, B, C]", "—"],
+        ["enqueue(D)", "[A, B, C, D]", "—"],
+        ["enqueue(E)", "[A, B, C, D, E]", "—"],
+        ["dequeue()", "[B, C, D, E]", "A"],
+    ],
+) + (
+    "<p>这一次出队只移除 A，B 成为队头，E 仍是队尾。如继续出队，剩余元素按 B → C → D → E 移除。</p>"
+    '<p lang="en">The single dequeue removes A. B becomes the front, and E remains the rear. '
+    "If dequeuing continues, the remaining removal order is B → C → D → E.</p>"
+)
+
 
 bucket20 = table(["index", "bucket（chaining）"], [["0", ""], ["1", "(1, 4)"], ["2", "(42, 7) → (2, 21)"], ["3", ""], ["4", "(4, 14)"], ["5 … 18", ""], ["19", "(39, 3)"]], "bucket")
 A["hash-n20"] = "<p><b>(a)</b></p>" + code("""

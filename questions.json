@@ -219,6 +219,109 @@
     "123": "31–33",
     "125": "34"
    }
+  },
+  "F26": {
+   "title": "2026 Fall Final Exam",
+   "short": "26秋期末",
+   "note": "按所提供的第 1–5 页照片转录，涵盖可见的原卷第 1–47 题。",
+   "order": [
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251
+   ],
+   "numbers": {
+    "205": "1",
+    "206": "2",
+    "207": "3",
+    "208": "4",
+    "209": "5",
+    "210": "6",
+    "211": "7",
+    "212": "8",
+    "213": "9",
+    "214": "10",
+    "215": "11",
+    "216": "12",
+    "217": "13",
+    "218": "14",
+    "219": "15",
+    "220": "16",
+    "221": "17",
+    "222": "18",
+    "223": "19",
+    "224": "20",
+    "225": "21",
+    "226": "22",
+    "227": "23",
+    "228": "24",
+    "229": "25",
+    "230": "26",
+    "231": "27",
+    "232": "28",
+    "233": "29",
+    "234": "30",
+    "235": "31",
+    "236": "32",
+    "237": "33",
+    "238": "34",
+    "239": "35",
+    "240": "36",
+    "241": "37",
+    "242": "38",
+    "243": "39",
+    "244": "40",
+    "245": "41",
+    "246": "42",
+    "247": "43",
+    "248": "44",
+    "249": "45",
+    "250": "46",
+    "251": "47"
+   }
   }
  },
  "questions": [
@@ -260,6 +363,153 @@
     "options": [
      "正确（True）",
      "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 221,
+   "label": "L1-MC01",
+   "key": "f26-q17",
+   "chapter": 0,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What does a recursive method need in order to stop making recursive calls?",
+   "options": [
+    "A constructor",
+    "A base case",
+    "A loop counter",
+    "A static field"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "递归需要可到达的基本情形。到达后直接返回。",
+   "note": "",
+   "references": "Lecture 1 · Recursion (Ch18)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "17"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "递归需要可到达的基本情形。到达后直接返回。",
+    "en": "Recursion needs a reachable base case that returns without making another recursive call."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "递归方法需要什么才能停止递归调用？",
+    "options": [
+     "一个构造方法",
+     "一个基本情形",
+     "一个循环计数器",
+     "一个静态字段"
+    ]
+   }
+  },
+  {
+   "id": 240,
+   "label": "L1-MC02",
+   "key": "f26-q36",
+   "chapter": 0,
+   "bank": "mc",
+   "type": "mc",
+   "text": "How does a recursive method typically continue solving a problem?",
+   "options": [
+    "It applies the same approach to a smaller version of the problem",
+    "It repeats the same call with unchanged data",
+    "It replaces all method calls with a constructor",
+    "It skips the base case"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "每次递归求解规模更小的同类问题，直到到达基本情形。",
+   "note": "",
+   "references": "Lecture 1 · Recursion (Ch18)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "36"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "每次递归求解规模更小的同类问题，直到到达基本情形。",
+    "en": "A recursive method applies the same approach to a smaller instance until it reaches a base case."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "递归方法通常怎样继续求解？",
+    "options": [
+     "用相同的方法求解规模更小的同类问题",
+     "使用相同数据重复调用",
+     "用构造方法替换所有方法调用",
+     "跳过基本情形"
+    ]
+   }
+  },
+  {
+   "id": 249,
+   "label": "L1-MC03",
+   "key": "f26-q45",
+   "chapter": 0,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What is the base case’s main job in recursion?",
+   "options": [
+    "To make the method call itself again",
+    "To end the recursive process",
+    "To sort the recursive calls",
+    "To save the result in a queue"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "基本情形直接得到结果，终止这一分支的递归调用。",
+   "note": "",
+   "references": "Lecture 1 · Recursion (Ch18)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "45"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "基本情形直接得到结果，终止这一分支的递归调用。",
+    "en": "The base case terminates the recursion by returning directly."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "基本情形在递归中的主要作用是什么？",
+    "options": [
+     "让方法再次调用自己",
+     "终止递归过程",
+     "对递归调用排序",
+     "把结果存入队列"
     ]
    }
   },
@@ -513,6 +763,251 @@
     "options": [
      "正确（True）",
      "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 223,
+   "label": "L2-MC01",
+   "key": "f26-q19",
+   "chapter": 1,
+   "bank": "mc",
+   "type": "mc",
+   "text": "If a method receives an int argument, what does Java pass to its parameter?",
+   "options": [
+    "A copy of the value",
+    "The original variable itself",
+    "A reference to the object’s address",
+    "A copy of the method"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "Java 按值传递。int 形参接收实参值的副本。",
+   "note": "",
+   "references": "Lecture 2 · Objects, Classes & References",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "19"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "Java 按值传递。int 形参接收实参值的副本。",
+    "en": "Java passes arguments by value. An int parameter receives a copy of the argument’s value."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "如果一个方法接收 int 实参，Java 会传给形参什么？",
+    "options": [
+     "值的副本",
+     "原变量本身",
+     "对对象地址的引用",
+     "方法的副本"
+    ]
+   }
+  },
+  {
+   "id": 227,
+   "label": "L2-MC02",
+   "key": "f26-q23",
+   "chapter": 1,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What does a class provide in object-oriented programming?",
+   "options": [
+    "A definition of the fields and methods for objects of that type",
+    "A memory address for every variable",
+    "A list of values sorted by default",
+    "A rule that prevents methods from being called"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "类定义该类型对象的状态（字段）和行为（方法）。",
+   "note": "",
+   "references": "Lecture 2 · Objects, Classes & References",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "23"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "类定义该类型对象的状态（字段）和行为（方法）。",
+    "en": "A class defines the fields and methods of objects of that type."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "在面向对象编程中，类提供什么？",
+    "options": [
+     "定义该类型对象的字段和方法",
+     "每个变量的内存地址",
+     "一个默认已排序的值列表",
+     "一条防止方法被调用的规则"
+    ]
+   }
+  },
+  {
+   "id": 234,
+   "label": "L2-MC03",
+   "key": "f26-q30",
+   "chapter": 1,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What does the this keyword refer to inside an instance method?",
+   "options": [
+    "The current object",
+    "The superclass constructor",
+    "The method’s return value",
+    "The current package"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "this 引用当前对象，也就是调用此实例方法的对象。",
+   "note": "",
+   "references": "Lecture 2 · Objects, Classes & References",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "30"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "this 引用当前对象，也就是调用此实例方法的对象。",
+    "en": "Inside an instance method, this refers to the current object, the receiver of the call."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "实例方法中的 this 关键字指向什么？",
+    "options": [
+     "当前对象",
+     "父类构造方法",
+     "方法的返回值",
+     "当前包"
+    ]
+   }
+  },
+  {
+   "id": 243,
+   "label": "L2-MC04",
+   "key": "f26-q39",
+   "chapter": 1,
+   "bank": "mc",
+   "type": "mc",
+   "text": "When a superclass constructor is used by a subclass, which is true?",
+   "options": [
+    "It is inherited automatically as a subclass constructor",
+    "It may be invoked explicitly or implicitly",
+    "It can only run after all subclass methods finish",
+    "It cannot be called from a subclass"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "构造方法不会被继承。子类构造时可以显式调用 super(...)，也可以隐式调用可访问的父类无参构造方法。",
+   "note": "",
+   "references": "Lecture 2 · Objects, Classes & References",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "39"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "构造方法不会被继承。子类构造时可以显式调用 super(...)，也可以隐式调用可访问的父类无参构造方法。",
+    "en": "Constructors are not inherited. A superclass constructor can be invoked explicitly with super(...) or implicitly through an accessible no-argument constructor."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "子类使用父类构造方法时，下列哪项正确？",
+    "options": [
+     "自动继承为子类的构造方法",
+     "可以显式或隐式调用",
+     "只能在子类所有方法执行完后运行",
+     "不能从子类调用"
+    ]
+   }
+  },
+  {
+   "id": 245,
+   "label": "L2-MC05",
+   "key": "f26-q41",
+   "chapter": 1,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What information does a class-type variable hold?",
+   "options": [
+    "The complete object’s contents copied into the variable",
+    "A reference to the object",
+    "Only the object’s first field",
+    "The object’s method list"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "类类型变量保存对象引用，也可能是 null。",
+   "note": "",
+   "references": "Lecture 2 · Objects, Classes & References",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "41"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "类类型变量保存对象引用，也可能是 null。",
+    "en": "A class-type variable holds a reference to an object, or null."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "类类型变量保存什么信息？",
+    "options": [
+     "复制到变量中的完整对象内容",
+     "指向对象的引用",
+     "只有对象的第一个字段",
+     "对象的方法列表"
     ]
    }
   },
@@ -1178,6 +1673,251 @@
    }
   },
   {
+   "id": 226,
+   "label": "L3-MC04",
+   "key": "f26-q22",
+   "chapter": 2,
+   "bank": "mc",
+   "type": "mc",
+   "text": "Which type can be used as a Java generic argument?",
+   "options": [
+    "char",
+    "double",
+    "Integer",
+    "int"
+   ],
+   "answer": "C",
+   "answers": [],
+   "explanation": "泛型实参必须是引用类型。Integer 是包装类，char、double 和 int 都是基本类型。",
+   "note": "",
+   "references": "Lecture 3 · Generics (Ch19)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "22"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "泛型实参必须是引用类型。Integer 是包装类，char、double 和 int 都是基本类型。",
+    "en": "A generic type argument must be a reference type. Integer is a wrapper class."
+   },
+   "option_explanations": [
+    "",
+    "",
+    "应选。",
+    ""
+   ],
+   "zh": {
+    "text": "以下哪个类型可以作为 Java 泛型实参？",
+    "options": [
+     "char",
+     "double",
+     "Integer",
+     "int"
+    ]
+   }
+  },
+  {
+   "id": 230,
+   "label": "L3-MC05",
+   "key": "f26-q26",
+   "chapter": 2,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What does the type argument in ArrayList<String> indicate?",
+   "options": [
+    "The list’s capacity",
+    "The type of elements the list is designed to hold",
+    "The list’s starting index",
+    "The return type of add()"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "String 指定列表的元素类型，由编译器检查加入的元素。",
+   "note": "",
+   "references": "Lecture 3 · Generics (Ch19)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "26"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "String 指定列表的元素类型，由编译器检查加入的元素。",
+    "en": "String is the element type. The compiler checks that elements added to the list match that type."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "ArrayList<String> 中的类型实参表示什么？",
+    "options": [
+     "列表的容量",
+     "该列表用于保存的元素类型",
+     "列表的起始下标",
+     "add() 的返回类型"
+    ]
+   }
+  },
+  {
+   "id": 235,
+   "label": "L3-MC06",
+   "key": "f26-q31",
+   "chapter": 2,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What is one advantage of using generics?",
+   "options": [
+    "They allow primitive types directly as type arguments",
+    "They help catch type errors during compilation",
+    "They eliminate the need to declare variables",
+    "They force all objects to use the same class"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "泛型把部分类型错误提前到编译期发现，也减少显式强制类型转换。",
+   "note": "",
+   "references": "Lecture 3 · Generics (Ch19)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "31"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "泛型把部分类型错误提前到编译期发现，也减少显式强制类型转换。",
+    "en": "Generics help catch type errors at compile time and reduce the need for explicit casts."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "使用泛型的一项优点是什么？",
+    "options": [
+     "允许直接用基本类型作为类型实参",
+     "帮助在编译时发现类型错误",
+     "无需再声明变量",
+     "强制所有对象使用同一个类"
+    ]
+   }
+  },
+  {
+   "id": 238,
+   "label": "L3-MC07",
+   "key": "f26-q34",
+   "chapter": 2,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What is a raw type in Java?",
+   "options": [
+    "A generic type used without naming a specific type argument",
+    "A type that holds only primitive values",
+    "A type with no constructor",
+    "A type that cannot be instantiated"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "原始类型是省略类型实参的泛型类型，例如 List。List<String> 是参数化类型。",
+   "note": "",
+   "references": "Lecture 3 · Generics (Ch19)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "34"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "原始类型是省略类型实参的泛型类型，例如 List。List<String> 是参数化类型。",
+    "en": "A raw type is a generic type used without type arguments, such as List. List<String> is parameterized."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "Java 中的原始类型（raw type）是什么？",
+    "options": [
+     "使用时省略具体类型实参的泛型类型",
+     "只能保存基本类型数值的类型",
+     "没有构造方法的类型",
+     "无法实例化的类型"
+    ]
+   }
+  },
+  {
+   "id": 248,
+   "label": "L3-MC08",
+   "key": "f26-q44",
+   "chapter": 2,
+   "bank": "mc",
+   "type": "mc",
+   "text": "Where is a generic method’s type parameter declared?",
+   "options": [
+    "Before its return type in the method header",
+    "After the method’s closing brace",
+    "Inside the method body only",
+    "After the class name in every case"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "泛型方法的 <T> 写在方法头的返回类型前，例如 public static <T> T id(T x)。",
+   "note": "",
+   "references": "Lecture 3 · Generics (Ch19)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "44"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "泛型方法的 <T> 写在方法头的返回类型前，例如 public static <T> T id(T x)。",
+    "en": "A generic method declares its type parameter before the return type, as in public static <T> T id(T x)."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "泛型方法的类型参数声明在哪里？",
+    "options": [
+     "在方法头中，位于返回类型之前",
+     "位于方法的右花括号之后",
+     "只在方法体内",
+     "始终位于类名之后"
+    ]
+   }
+  },
+  {
    "id": 20,
    "label": "L3-FB01",
    "key": "wrapper",
@@ -1794,6 +2534,331 @@
    }
   },
   {
+   "id": 205,
+   "label": "L4-TF11",
+   "key": "f26-q01",
+   "chapter": 3,
+   "bank": "tf",
+   "type": "tf",
+   "text": "An interface can specify the method signatures for an ADT.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "接口可以用方法签名声明 ADT 提供哪些操作，由具体实现决定操作怎么执行。",
+   "note": "",
+   "references": "Lecture 4 · ADTs, Interfaces & Lists (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "1"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "接口可以用方法签名声明 ADT 提供哪些操作，由具体实现决定操作怎么执行。",
+    "en": "An interface specifies an ADT’s operations through method signatures. The implementation determines how those operations work."
+   },
+   "option_explanations": [
+    "应选。接口可以用方法签名声明 ADT 提供哪些操作，由具体实现决定操作怎么执行。",
+    "不选。接口可以用方法签名声明 ADT 提供哪些操作，由具体实现决定操作怎么执行。"
+   ],
+   "zh": {
+    "text": "接口可以规定抽象数据类型（ADT）的操作方法签名。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 206,
+   "label": "L4-TF12",
+   "key": "f26-q02",
+   "chapter": 3,
+   "bank": "tf",
+   "type": "tf",
+   "text": "A Java List can contain duplicate elements.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "List 按位置存放元素，可以包含重复值。",
+   "note": "",
+   "references": "Lecture 4 · ADTs, Interfaces & Lists (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "2"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "List 按位置存放元素，可以包含重复值。",
+    "en": "A List stores elements by position and can contain duplicates."
+   },
+   "option_explanations": [
+    "应选。List 按位置存放元素，可以包含重复值。",
+    "不选。List 按位置存放元素，可以包含重复值。"
+   ],
+   "zh": {
+    "text": "Java 的 List 可以包含重复元素。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 207,
+   "label": "L4-TF13",
+   "key": "f26-q03",
+   "chapter": 3,
+   "bank": "tf",
+   "type": "tf",
+   "text": "A ListIterator supports traversal in both directions.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "ListIterator 可以用 next() 向前遍历，用 previous() 向后遍历。",
+   "note": "",
+   "references": "Lecture 4 · ADTs, Interfaces & Lists (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "3"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "ListIterator 可以用 next() 向前遍历，用 previous() 向后遍历。",
+    "en": "A ListIterator supports traversal in both directions through next() and previous()."
+   },
+   "option_explanations": [
+    "应选。ListIterator 可以用 next() 向前遍历，用 previous() 向后遍历。",
+    "不选。ListIterator 可以用 next() 向前遍历，用 previous() 向后遍历。"
+   ],
+   "zh": {
+    "text": "ListIterator 支持双向遍历。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 222,
+   "label": "L4-MC01",
+   "key": "f26-q18",
+   "chapter": 3,
+   "bank": "mc",
+   "type": "mc",
+   "text": "Which statement about a List is correct?",
+   "options": [
+    "It does not allow repeated elements",
+    "It stores elements in sequence and allows positions to be specified",
+    "It always keeps elements sorted",
+    "It only allows insertion at the beginning"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "List 是按位置组织的序列，可以按下标访问，也可以包含重复元素。",
+   "note": "",
+   "references": "Lecture 4 · ADTs, Interfaces & Lists (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "18"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "List 是按位置组织的序列，可以按下标访问，也可以包含重复元素。",
+    "en": "A List stores elements in sequence and gives access by position. It can contain duplicates."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "下列关于 List 的说法哪项正确？",
+    "options": [
+     "不允许重复元素",
+     "按顺序保存元素，并允许指定位置",
+     "始终按大小排序",
+     "只能在开头插入"
+    ]
+   }
+  },
+  {
+   "id": 228,
+   "label": "L4-MC02",
+   "key": "f26-q24",
+   "chapter": 3,
+   "bank": "mc",
+   "type": "mc",
+   "text": "Which statement best describes an abstract data type?",
+   "options": [
+    "A specification of data values and the operations available on them",
+    "A specific arrangement of bytes in memory",
+    "A Java method that has no parameters",
+    "A collection that cannot be changed"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "ADT 定义可用的数据值和操作，以及这些操作的行为。具体内存布局由实现决定。",
+   "note": "",
+   "references": "Lecture 4 · ADTs, Interfaces & Lists (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "24"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "ADT 定义可用的数据值和操作，以及这些操作的行为。具体内存布局由实现决定。",
+    "en": "An ADT specifies the data values, available operations, and their behavior. The implementation determines the memory layout."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "哪种说法最准确地描述了抽象数据类型？",
+    "options": [
+     "对数据值及其可用操作的规范",
+     "字节在内存中的一种特定排列",
+     "一个没有参数的 Java 方法",
+     "一个不可修改的集合"
+    ]
+   }
+  },
+  {
+   "id": 237,
+   "label": "L4-MC03",
+   "key": "f26-q33",
+   "chapter": 3,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What does a ListIterator support?",
+   "options": [
+    "Traversing a list in both directions",
+    "Preventing duplicate values",
+    "Sorting objects automatically",
+    "Converting a list into a map"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "ListIterator 的 next() 和 previous() 支持向前、向后遍历。",
+   "note": "",
+   "references": "Lecture 4 · ADTs, Interfaces & Lists (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "33"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "ListIterator 的 next() 和 previous() 支持向前、向后遍历。",
+    "en": "A ListIterator traverses a list in both directions using next() and previous()."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "ListIterator 支持什么操作？",
+    "options": [
+     "沿两个方向遍历列表",
+     "防止重复值",
+     "自动排序对象",
+     "将列表转换为 Map"
+    ]
+   }
+  },
+  {
+   "id": 241,
+   "label": "L4-MC04",
+   "key": "f26-q37",
+   "chapter": 3,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What does an interface generally specify when used to design an ADT?",
+   "options": [
+    "The operation names and method signatures",
+    "The private memory layout of every implementation",
+    "The exact input data for every program",
+    "The order in which objects are stored in memory"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "接口通过方法签名规定 ADT 提供哪些操作，具体存储结构由实现决定。",
+   "note": "",
+   "references": "Lecture 4 · ADTs, Interfaces & Lists (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "37"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "接口通过方法签名规定 ADT 提供哪些操作，具体存储结构由实现决定。",
+    "en": "An interface specifies the operation names and method signatures an ADT exposes. Implementations choose the storage layout."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "用接口设计 ADT 时，接口通常规定什么？",
+    "options": [
+     "操作名称和方法签名",
+     "每种实现的私有内存布局",
+     "每个程序的确切输入数据",
+     "对象在内存中的存储顺序"
+    ]
+   }
+  },
+  {
    "id": 34,
    "label": "L4-FB01",
    "key": "iface-headers",
@@ -1961,6 +3026,178 @@
    }
   },
   {
+   "id": 208,
+   "label": "L5-TF01",
+   "key": "f26-q04",
+   "chapter": 4,
+   "bank": "tf",
+   "type": "tf",
+   "text": "A stack follows the first-in, first-out ordering rule.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "栈是后进先出（LIFO），队列是先进先出（FIFO）。",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "4"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "栈是后进先出（LIFO），队列是先进先出（FIFO）。",
+    "en": "A stack is last in, first out (LIFO). A queue is first in, first out (FIFO)."
+   },
+   "option_explanations": [
+    "不选。栈是后进先出（LIFO），队列是先进先出（FIFO）。",
+    "应选。栈是后进先出（LIFO），队列是先进先出（FIFO）。"
+   ],
+   "zh": {
+    "text": "栈遵循先进先出规则。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 209,
+   "label": "L5-TF02",
+   "key": "f26-q05",
+   "chapter": 4,
+   "bank": "tf",
+   "type": "tf",
+   "text": "In a stack, pop() removes and returns the top element.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "对非空栈调用 pop() 会移除并返回栈顶元素，peek() 只查看栈顶。",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "5"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "对非空栈调用 pop() 会移除并返回栈顶元素，peek() 只查看栈顶。",
+    "en": "On a nonempty stack, pop() removes and returns the top element. peek() reads it without removing it."
+   },
+   "option_explanations": [
+    "应选。对非空栈调用 pop() 会移除并返回栈顶元素，peek() 只查看栈顶。",
+    "不选。对非空栈调用 pop() 会移除并返回栈顶元素，peek() 只查看栈顶。"
+   ],
+   "zh": {
+    "text": "在栈中，pop() 移除并返回栈顶元素。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 210,
+   "label": "L5-TF03",
+   "key": "f26-q06",
+   "chapter": 4,
+   "bank": "tf",
+   "type": "tf",
+   "text": "In a queue, elements are normally added at the rear and removed from the front.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "从队尾入队，从队头出队。",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "6"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "从队尾入队，从队头出队。",
+    "en": "Enqueue at the rear and dequeue from the front."
+   },
+   "option_explanations": [
+    "应选。从队尾入队，从队头出队。",
+    "不选。从队尾入队，从队头出队。"
+   ],
+   "zh": {
+    "text": "普通队列从队尾添加元素，从队头移除元素。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 211,
+   "label": "L5-TF04",
+   "key": "f26-q07",
+   "chapter": 4,
+   "bank": "tf",
+   "type": "tf",
+   "text": "An array-based stack commonly uses t = -1 to represent an empty stack.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "如果 t 表示零起始数组中的栈顶下标，t = −1 表示空栈。第一个元素的下标是 0。",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "7"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "如果 t 表示零起始数组中的栈顶下标，t = −1 表示空栈。第一个元素的下标是 0。",
+    "en": "When t is the top index of a zero-based array stack, t = −1 means the stack is empty. The first element is at index 0."
+   },
+   "option_explanations": [
+    "应选。如果 t 表示零起始数组中的栈顶下标，t = −1 表示空栈。第一个元素的下标是 0。",
+    "不选。如果 t 表示零起始数组中的栈顶下标，t = −1 表示空栈。第一个元素的下标是 0。"
+   ],
+   "zh": {
+    "text": "用数组实现栈时，通常用 t = -1 表示空栈。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
    "id": 38,
    "label": "L5-MC01",
    "key": "queue-adt",
@@ -2055,6 +3292,251 @@
      "deque( )",
      "enque( )",
      "add( )"
+    ]
+   }
+  },
+  {
+   "id": 225,
+   "label": "L5-MC03",
+   "key": "f26-q21",
+   "chapter": 4,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What is the result of calling pop() on a nonempty stack?",
+   "options": [
+    "The bottom item is returned",
+    "The top item is removed and returned",
+    "A new item is added to the top",
+    "The stack is sorted"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "pop() 移除并返回栈顶元素。",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "21"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "pop() 移除并返回栈顶元素。",
+    "en": "pop() removes and returns the top element."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "对非空栈调用 pop() 会怎样？",
+    "options": [
+     "返回栈底元素",
+     "移除并返回栈顶元素",
+     "在栈顶加入新元素",
+     "将栈排序"
+    ]
+   }
+  },
+  {
+   "id": 229,
+   "label": "L5-MC04",
+   "key": "f26-q25",
+   "chapter": 4,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What ordering rule does a queue use?",
+   "options": [
+    "Last in, first out",
+    "First in, first out",
+    "Highest value first",
+    "Most recently accessed first"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "队列遵循先进先出（FIFO），最先入队的元素最先出队。",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "25"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "队列遵循先进先出（FIFO），最先入队的元素最先出队。",
+    "en": "A queue follows first in, first out (FIFO). The earliest enqueued element leaves first."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "队列使用什么顺序规则？",
+    "options": [
+     "后进先出",
+     "先进先出",
+     "值最大的先出",
+     "最近访问的先出"
+    ]
+   }
+  },
+  {
+   "id": 232,
+   "label": "L5-MC05",
+   "key": "f26-q28",
+   "chapter": 4,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What does t = -1 usually mean in an array-based stack?",
+   "options": [
+    "The stack has reached capacity",
+    "The stack contains one item",
+    "The stack is empty",
+    "The top item is at index -1"
+   ],
+   "answer": "C",
+   "answers": [],
+   "explanation": "t 是零起始数组的栈顶下标。t = −1 表示当前没有栈顶元素。",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "28"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "t 是零起始数组的栈顶下标。t = −1 表示当前没有栈顶元素。",
+    "en": "If t is the top index, t = −1 means the stack is empty."
+   },
+   "option_explanations": [
+    "",
+    "",
+    "应选。",
+    ""
+   ],
+   "zh": {
+    "text": "在数组实现的栈中，t = -1 通常表示什么？",
+    "options": [
+     "栈已满",
+     "栈内有一个元素",
+     "栈为空",
+     "栈顶元素位于下标 -1"
+    ]
+   }
+  },
+  {
+   "id": 236,
+   "label": "L5-MC06",
+   "key": "f26-q32",
+   "chapter": 4,
+   "bank": "mc",
+   "type": "mc",
+   "text": "Where does a queue normally add and remove elements?",
+   "options": [
+    "Adds at the front, removes at the rear",
+    "Adds at the rear, removes at the front",
+    "Adds and removes at the front",
+    "Adds and removes at the rear"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "入队在队尾，出队在队头。",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "32"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "入队在队尾，出队在队头。",
+    "en": "A queue adds elements at the rear and removes them from the front."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "普通队列通常在哪一端添加和移除元素？",
+    "options": [
+     "队头添加，队尾移除",
+     "队尾添加，队头移除",
+     "都在队头",
+     "都在队尾"
+    ]
+   }
+  },
+  {
+   "id": 244,
+   "label": "L5-MC07",
+   "key": "f26-q40",
+   "chapter": 4,
+   "bank": "mc",
+   "type": "mc",
+   "text": "Which ordering principle describes a stack?",
+   "options": [
+    "First in, first out",
+    "Last in, first out",
+    "Sorted order",
+    "Insertion order"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "栈遵循后进先出（LIFO）。最后入栈的元素先出栈。",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "40"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "栈遵循后进先出（LIFO）。最后入栈的元素先出栈。",
+    "en": "A stack follows last in, first out (LIFO). The most recently pushed element is popped first."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "哪种顺序规则描述了栈？",
+    "options": [
+     "先进先出",
+     "后进先出",
+     "排序顺序",
+     "插入顺序"
     ]
    }
   },
@@ -2306,6 +3788,70 @@
    ],
    "zh": {
     "text": "依次 push 1、2、3 后执行 pop 并打印，输出是 ____[1]。",
+    "options": []
+   }
+  },
+  {
+   "id": 250,
+   "label": "L5-ES01",
+   "key": "f26-q46",
+   "chapter": 4,
+   "bank": "essay",
+   "type": "essay",
+   "text": "Explain the FIFO rule used by a queue.",
+   "options": [],
+   "answer": null,
+   "answers": [],
+   "explanation": "",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "46"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "FIFO 是先进先出。元素从队尾入队、从队头出队，因此最早入队的元素最早出队。",
+    "en": "FIFO means first in, first out. Elements enter at the rear and leave at the front, so the earliest enqueued element is removed first."
+   },
+   "html": "<p>FIFO 是先进先出。元素从队尾入队、从队头出队，因此最早入队的元素最早出队。</p><p lang=\"en\">FIFO means first in, first out. Elements enter at the rear and leave at the front, so the earliest enqueued element is removed first.</p>",
+   "zh": {
+    "text": "解释队列使用的 FIFO 规则。",
+    "options": []
+   }
+  },
+  {
+   "id": 251,
+   "label": "L5-ES02",
+   "key": "f26-q47",
+   "chapter": 4,
+   "bank": "essay",
+   "type": "essay",
+   "text": "Trace the contents and removal order after enqueuing A, B, C, D, and E, then performing one dequeue.",
+   "options": [],
+   "answer": null,
+   "answers": [],
+   "explanation": "",
+   "note": "",
+   "references": "Lecture 5 · Stacks & Queues (Ch20)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "47"
+   },
+   "src": [
+    "F26"
+   ],
+   "html": "<table class=\"ans-table \"><tr><th>操作 · Operation</th><th>队头到队尾 · Front to rear</th><th>移除 · Removed</th></tr><tr><td>Initial</td><td>[]</td><td>—</td></tr><tr><td>enqueue(A)</td><td>[A]</td><td>—</td></tr><tr><td>enqueue(B)</td><td>[A, B]</td><td>—</td></tr><tr><td>enqueue(C)</td><td>[A, B, C]</td><td>—</td></tr><tr><td>enqueue(D)</td><td>[A, B, C, D]</td><td>—</td></tr><tr><td>enqueue(E)</td><td>[A, B, C, D, E]</td><td>—</td></tr><tr><td>dequeue()</td><td>[B, C, D, E]</td><td>A</td></tr></table><p>这一次出队只移除 A，B 成为队头，E 仍是队尾。如继续出队，剩余元素按 B → C → D → E 移除。</p><p lang=\"en\">The single dequeue removes A. B becomes the front, and E remains the rear. If dequeuing continues, the remaining removal order is B → C → D → E.</p>",
+   "zh": {
+    "text": "依次将 A、B、C、D 和 E 入队，再执行一次出队。写出队列内容和移除顺序。",
     "options": []
    }
   },
@@ -3119,6 +4665,307 @@
    }
   },
   {
+   "id": 212,
+   "label": "L6-TF19",
+   "key": "f26-q08",
+   "chapter": 5,
+   "bank": "tf",
+   "type": "tf",
+   "text": "A set allows duplicate elements.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "Set 不包含重复元素。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "8"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "Set 不包含重复元素。",
+    "en": "A set contains no duplicate elements."
+   },
+   "option_explanations": [
+    "不选。Set 不包含重复元素。",
+    "应选。Set 不包含重复元素。"
+   ],
+   "zh": {
+    "text": "集合允许重复元素。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 213,
+   "label": "L6-TF20",
+   "key": "f26-q09",
+   "chapter": 5,
+   "bank": "tf",
+   "type": "tf",
+   "text": "A LinkedHashSet maintains the order in which elements were inserted.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "LinkedHashSet 按插入顺序遍历元素。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "9"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "LinkedHashSet 按插入顺序遍历元素。",
+    "en": "A LinkedHashSet iterates over its elements in insertion order."
+   },
+   "option_explanations": [
+    "应选。LinkedHashSet 按插入顺序遍历元素。",
+    "不选。LinkedHashSet 按插入顺序遍历元素。"
+   ],
+   "zh": {
+    "text": "LinkedHashSet 保持元素的插入顺序。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 214,
+   "label": "L6-TF21",
+   "key": "f26-q10",
+   "chapter": 5,
+   "bank": "tf",
+   "type": "tf",
+   "text": "A TreeSet stores elements in sorted order.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "TreeSet 按自然顺序或指定比较器对元素排序。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "10"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "TreeSet 按自然顺序或指定比较器对元素排序。",
+    "en": "A TreeSet orders its elements by natural ordering or a supplied comparator."
+   },
+   "option_explanations": [
+    "应选。TreeSet 按自然顺序或指定比较器对元素排序。",
+    "不选。TreeSet 按自然顺序或指定比较器对元素排序。"
+   ],
+   "zh": {
+    "text": "TreeSet 按排序顺序存储元素。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 215,
+   "label": "L6-TF22",
+   "key": "f26-q11",
+   "chapter": 5,
+   "bank": "tf",
+   "type": "tf",
+   "text": "A map stores entries as key-value pairs.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "Map 的每个条目包含一个键及其对应的值。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "11"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "Map 的每个条目包含一个键及其对应的值。",
+    "en": "Each entry in a map consists of a key and its associated value."
+   },
+   "option_explanations": [
+    "应选。Map 的每个条目包含一个键及其对应的值。",
+    "不选。Map 的每个条目包含一个键及其对应的值。"
+   ],
+   "zh": {
+    "text": "Map 将条目存为键值对。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 216,
+   "label": "L6-TF23",
+   "key": "f26-q12",
+   "chapter": 5,
+   "bank": "tf",
+   "type": "tf",
+   "text": "A map can store two different values under the same key at the same time.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "同一个键一次只能关联一个值。再次 put 会替换该键对应的值。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "12"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "同一个键一次只能关联一个值。再次 put 会替换该键对应的值。",
+    "en": "A map associates each key with one value at a time. Putting the same key again replaces its value."
+   },
+   "option_explanations": [
+    "不选。同一个键一次只能关联一个值。再次 put 会替换该键对应的值。",
+    "应选。同一个键一次只能关联一个值。再次 put 会替换该键对应的值。"
+   ],
+   "zh": {
+    "text": "Map 可以让同一个键同时对应两个不同的值。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 217,
+   "label": "L6-TF24",
+   "key": "f26-q13",
+   "chapter": 5,
+   "bank": "tf",
+   "type": "tf",
+   "text": "A TreeMap supports traversing keys in sorted order.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "TreeMap 按自然顺序或指定比较器排列键。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "13"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "TreeMap 按自然顺序或指定比较器排列键。",
+    "en": "A TreeMap iterates over its keys in their natural order or in comparator order."
+   },
+   "option_explanations": [
+    "应选。TreeMap 按自然顺序或指定比较器排列键。",
+    "不选。TreeMap 按自然顺序或指定比较器排列键。"
+   ],
+   "zh": {
+    "text": "TreeMap 支持按排序顺序遍历键。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 219,
+   "label": "L6-TF25",
+   "key": "f26-q15",
+   "chapter": 5,
+   "bank": "tf",
+   "type": "tf",
+   "text": "HashSet guarantees that elements are returned in insertion order.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "HashSet 不保证遍历顺序。LinkedHashSet 保持插入顺序。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "15"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "HashSet 不保证遍历顺序。LinkedHashSet 保持插入顺序。",
+    "en": "A HashSet provides no iteration-order guarantee. A LinkedHashSet preserves insertion order."
+   },
+   "option_explanations": [
+    "不选。HashSet 不保证遍历顺序。LinkedHashSet 保持插入顺序。",
+    "应选。HashSet 不保证遍历顺序。LinkedHashSet 保持插入顺序。"
+   ],
+   "zh": {
+    "text": "HashSet 保证按元素插入顺序返回元素。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
    "id": 65,
    "label": "L6-MC01",
    "key": "ordered-ds",
@@ -3712,6 +5559,251 @@
      "[1, 2, 3, 5, 6]",
      "[1, 5]",
      "[2, 3, 6]"
+    ]
+   }
+  },
+  {
+   "id": 224,
+   "label": "L6-MC13",
+   "key": "f26-q20",
+   "chapter": 5,
+   "bank": "mc",
+   "type": "mc",
+   "text": "Which collection keeps set elements in the order they were added?",
+   "options": [
+    "TreeSet",
+    "HashSet",
+    "LinkedHashSet",
+    "SortedSet"
+   ],
+   "answer": "C",
+   "answers": [],
+   "explanation": "LinkedHashSet 保持插入顺序。TreeSet 按比较规则排序，HashSet 不保证顺序。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "20"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "LinkedHashSet 保持插入顺序。TreeSet 按比较规则排序，HashSet 不保证顺序。",
+    "en": "LinkedHashSet preserves insertion order. TreeSet sorts its elements, and HashSet guarantees no iteration order."
+   },
+   "option_explanations": [
+    "",
+    "",
+    "应选。",
+    ""
+   ],
+   "zh": {
+    "text": "哪一种集合会按添加顺序保存集合元素？",
+    "options": [
+     "TreeSet",
+     "HashSet",
+     "LinkedHashSet",
+     "SortedSet"
+    ]
+   }
+  },
+  {
+   "id": 233,
+   "label": "L6-MC14",
+   "key": "f26-q29",
+   "chapter": 5,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What happens when put is called with a key that is already in a map?",
+   "options": [
+    "A second entry with the same key is added",
+    "The value associated with that key is updated",
+    "The entire map is cleared",
+    "The key is converted into a set"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "put 会更新已有键所关联的值，条目数保持原样。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "29"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "put 会更新已有键所关联的值，条目数保持原样。",
+    "en": "put replaces the value associated with the existing key. The number of entries stays the same."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "对 Map 中已经存在的键调用 put 会发生什么？",
+    "options": [
+     "新增第二个使用同一键的条目",
+     "更新该键对应的值",
+     "清空整个 Map",
+     "将该键转换成集合"
+    ]
+   }
+  },
+  {
+   "id": 239,
+   "label": "L6-MC15",
+   "key": "f26-q35",
+   "chapter": 5,
+   "bank": "mc",
+   "type": "mc",
+   "text": "Which concrete map class keeps its keys in sorted order?",
+   "options": [
+    "HashMap",
+    "LinkedHashMap",
+    "TreeMap",
+    "MapEntry"
+   ],
+   "answer": "C",
+   "answers": [],
+   "explanation": "TreeMap 按键排序，默认使用键的自然顺序。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "35"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "TreeMap 按键排序，默认使用键的自然顺序。",
+    "en": "TreeMap keeps its keys sorted, using natural ordering by default."
+   },
+   "option_explanations": [
+    "",
+    "",
+    "应选。",
+    ""
+   ],
+   "zh": {
+    "text": "哪个具体的 Map 类会按排序顺序保存键？",
+    "options": [
+     "HashMap",
+     "LinkedHashMap",
+     "TreeMap",
+     "MapEntry"
+    ]
+   }
+  },
+  {
+   "id": 242,
+   "label": "L6-MC16",
+   "key": "f26-q38",
+   "chapter": 5,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What does a set guarantee about its elements?",
+   "options": [
+    "Every element appears at least twice",
+    "Duplicate elements are not included",
+    "Elements are always inserted in sorted order",
+    "Each element must have a matching key"
+   ],
+   "answer": "B",
+   "answers": [],
+   "explanation": "Set 保证元素不重复。遍历顺序由具体实现决定。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "38"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "Set 保证元素不重复。遍历顺序由具体实现决定。",
+    "en": "A set guarantees uniqueness. Iteration order depends on its implementation."
+   },
+   "option_explanations": [
+    "",
+    "应选。",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "Set 对其元素提供什么保证？",
+    "options": [
+     "每个元素至少出现两次",
+     "不会包含重复元素",
+     "总是按排序顺序插入元素",
+     "每个元素必须有对应的键"
+    ]
+   }
+  },
+  {
+   "id": 247,
+   "label": "L6-MC17",
+   "key": "f26-q43",
+   "chapter": 5,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What is a collection in the Java Collections Framework?",
+   "options": [
+    "A container holding a group of objects",
+    "A method that converts primitives to objects",
+    "A class that stores a single memory address",
+    "An operation that always sorts elements"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "Collection 是表示一组对象（元素）的容器，例如 List、Set 和 Queue。",
+   "note": "",
+   "references": "Lecture 6 · Sets, Maps & Hash Tables (Ch21)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "43"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "Collection 是表示一组对象（元素）的容器，例如 List、Set 和 Queue。",
+    "en": "A collection is a container that represents a group of objects called elements."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "在 Java 集合框架中，collection 是什么？",
+    "options": [
+     "保存一组对象的容器",
+     "将基本类型转换成对象的方法",
+     "存储单个内存地址的类",
+     "总会排序元素的操作"
     ]
    }
   },
@@ -4951,6 +7043,49 @@
    }
   },
   {
+   "id": 218,
+   "label": "L9-TF01",
+   "key": "f26-q14",
+   "chapter": 8,
+   "bank": "tf",
+   "type": "tf",
+   "text": "A hash function maps a key to an index in a hash table.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "哈希函数根据键确定桶下标。不同键仍可能映射到同一桶。",
+   "note": "",
+   "references": "Lecture 9 · Hashing (Ch27)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "14"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "哈希函数根据键确定桶下标。不同键仍可能映射到同一桶。",
+    "en": "A hash function maps a key to a bucket index. Different keys can still map to the same bucket."
+   },
+   "option_explanations": [
+    "应选。哈希函数根据键确定桶下标。不同键仍可能映射到同一桶。",
+    "不选。哈希函数根据键确定桶下标。不同键仍可能映射到同一桶。"
+   ],
+   "zh": {
+    "text": "哈希函数把键映射到哈希表的下标。",
+    "options": [
+     "正确（True）",
+     "错误（False）"
+    ]
+   }
+  },
+  {
    "id": 109,
    "label": "L9-MC01",
    "key": "not-hash",
@@ -5309,6 +7444,104 @@
      "(K + j²) % N",
      "(K + j * (7 – K % 7)) % N",
      "(K + 1 * 7 – K % 7) % N"
+    ]
+   }
+  },
+  {
+   "id": 220,
+   "label": "L9-MC09",
+   "key": "f26-q16",
+   "chapter": 8,
+   "bank": "mc",
+   "type": "mc",
+   "text": "In a hash table, how is a key used to find where an entry belongs?",
+   "options": [
+    "It is converted by a hash function into a bucket index",
+    "It is sorted alphabetically",
+    "It is compared with every value in the table",
+    "It is stored as the entry’s value"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "对键应用哈希函数，得到条目所属的桶下标。",
+   "note": "",
+   "references": "Lecture 9 · Hashing (Ch27)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "16"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "对键应用哈希函数，得到条目所属的桶下标。",
+    "en": "Apply a hash function to the key to determine its bucket index."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "在哈希表中，如何用键确定条目的存放位置？",
+    "options": [
+     "用哈希函数将键转换为桶下标",
+     "按字母顺序对键排序",
+     "将键与表中每个值比较",
+     "将键存为条目的值"
+    ]
+   }
+  },
+  {
+   "id": 246,
+   "label": "L9-MC10",
+   "key": "f26-q42",
+   "chapter": 8,
+   "bank": "mc",
+   "type": "mc",
+   "text": "What role does a hash function play?",
+   "options": [
+    "It maps keys to indexes in a table",
+    "It sorts values in ascending order",
+    "It prevents objects from being stored",
+    "It changes each key into a duplicate value"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "哈希函数把键映射到哈希表的桶下标。",
+   "note": "",
+   "references": "Lecture 9 · Hashing (Ch27)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "42"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "哈希函数把键映射到哈希表的桶下标。",
+    "en": "A hash function maps keys to bucket indexes in the hash table."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "哈希函数起什么作用？",
+    "options": [
+     "把键映射为表的下标",
+     "按升序排列值",
+     "阻止对象被存储",
+     "把每个键变成重复的值"
     ]
    }
   },
@@ -5867,6 +8100,55 @@
     "options": [
      "正确（True）",
      "错误（False）"
+    ]
+   }
+  },
+  {
+   "id": 231,
+   "label": "L10-MC01",
+   "key": "f26-q27",
+   "chapter": 9,
+   "bank": "mc",
+   "type": "mc",
+   "text": "Before binary search can be applied correctly, what condition must the array meet?",
+   "options": [
+    "It must be sorted in increasing order",
+    "It must contain only unique values",
+    "It must have an odd length",
+    "It must contain only integers"
+   ],
+   "answer": "A",
+   "answers": [],
+   "explanation": "按课程中升序版本的二分查找，数组必须预先按升序排列。重复值可以存在。",
+   "note": "",
+   "references": "Lecture 10 · Analysis of Algorithms (Ch22)",
+   "review_revision": "2026-10-27.1",
+   "sources": [
+    "2026 秋季期末真题"
+   ],
+   "exam": {
+    "F26": "27"
+   },
+   "src": [
+    "F26"
+   ],
+   "concept_answer": {
+    "zh": "按课程中升序版本的二分查找，数组必须预先按升序排列。重复值可以存在。",
+    "en": "The standard ascending-order binary search requires an array sorted in increasing order. Duplicate values are allowed."
+   },
+   "option_explanations": [
+    "应选。",
+    "",
+    "",
+    ""
+   ],
+   "zh": {
+    "text": "要正确应用二分查找，数组必须满足什么条件？",
+    "options": [
+     "必须按升序排列",
+     "只能包含互不相同的值",
+     "长度必须是奇数",
+     "只能包含整数"
     ]
    }
   },
